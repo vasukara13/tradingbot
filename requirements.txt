@@ -1,0 +1,20 @@
+# Core data / numerics
+pandas>=2.0
+numpy>=1.24
+
+# Market data (free, no account needed to start)
+yfinance>=0.2.40
+
+# Dashboard + charts
+streamlit>=1.33
+plotly>=5.20
+
+# Config / timezone
+PyYAML>=6.0
+tzdata>=2024.1
+
+# HTTP (used to refresh official NSE equity lists)
+requests>=2.31
+
+# --- Dev / tests ---
+pytest>=8.0

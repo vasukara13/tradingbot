@@ -1,0 +1,2430 @@
+symbol,name,segment,industry
+ADANIENT.NS,Adani Enterprises Limited,nifty50,Metals & Mining
+ADANIPORTS.NS,Adani Ports and Special Economic Zone Limited,nifty50,Services
+APOLLOHOSP.NS,Apollo Hospitals Enterprise Limited,nifty50,Healthcare
+ASIANPAINT.NS,Asian Paints Limited,nifty50,Consumer Durables
+AXISBANK.NS,Axis Bank Limited,nifty50,Financial Services
+BAJAJ-AUTO.NS,Bajaj Auto Limited,nifty50,Automobile and Auto Components
+BAJAJFINSV.NS,Bajaj Finserv Limited,nifty50,Financial Services
+BAJFINANCE.NS,Bajaj Finance Limited,nifty50,Financial Services
+BEL.NS,Bharat Electronics Limited,nifty50,Capital Goods
+BHARTIARTL.NS,Bharti Airtel Limited,nifty50,Telecommunication
+BSE.NS,BSE Limited,nifty50,Financial Services
+CIPLA.NS,Cipla Limited,nifty50,Healthcare
+COALINDIA.NS,Coal India Limited,nifty50,Oil Gas & Consumable Fuels
+DRREDDY.NS,Dr. Reddy's Laboratories Limited,nifty50,Healthcare
+EICHERMOT.NS,Eicher Motors Limited,nifty50,Automobile and Auto Components
+ETERNAL.NS,ETERNAL LIMITED,nifty50,Consumer Services
+GRASIM.NS,Grasim Industries Limited,nifty50,Construction Materials
+HCLTECH.NS,HCL Technologies Limited,nifty50,Information Technology
+HDFCBANK.NS,HDFC Bank Limited,nifty50,Financial Services
+HDFCLIFE.NS,HDFC Life Insurance Company Limited,nifty50,Financial Services
+HINDALCO.NS,Hindalco Industries Limited,nifty50,Metals & Mining
+HINDUNILVR.NS,Hindustan Unilever Limited,nifty50,Fast Moving Consumer Goods
+ICICIBANK.NS,ICICI Bank Limited,nifty50,Financial Services
+INDIGO.NS,InterGlobe Aviation Limited,nifty50,Services
+INFY.NS,Infosys Limited,nifty50,Information Technology
+ITC.NS,ITC Limited,nifty50,Fast Moving Consumer Goods
+JIOFIN.NS,Jio Financial Services Limited,nifty50,Financial Services
+JSWSTEEL.NS,JSW Steel Limited,nifty50,Metals & Mining
+KOTAKBANK.NS,Kotak Mahindra Bank Limited,nifty50,Financial Services
+LT.NS,Larsen & Toubro Limited,nifty50,Construction
+M&M.NS,Mahindra & Mahindra Limited,nifty50,Automobile and Auto Components
+MARUTI.NS,Maruti Suzuki India Limited,nifty50,Automobile and Auto Components
+MAXHEALTH.NS,Max Healthcare Institute Limited,nifty50,Healthcare
+NESTLEIND.NS,Nestle India Limited,nifty50,Fast Moving Consumer Goods
+NTPC.NS,NTPC Limited,nifty50,Power
+ONGC.NS,Oil & Natural Gas Corporation Limited,nifty50,Oil Gas & Consumable Fuels
+POWERGRID.NS,Power Grid Corporation of India Limited,nifty50,Power
+RELIANCE.NS,Reliance Industries Limited,nifty50,Oil Gas & Consumable Fuels
+SBILIFE.NS,SBI Life Insurance Company Limited,nifty50,Financial Services
+SBIN.NS,State Bank of India,nifty50,Financial Services
+SHRIRAMFIN.NS,Shriram Finance Limited,nifty50,Financial Services
+SUNPHARMA.NS,Sun Pharmaceutical Industries Limited,nifty50,Healthcare
+TATACONSUM.NS,TATA CONSUMER PRODUCTS LIMITED,nifty50,Fast Moving Consumer Goods
+TATASTEEL.NS,Tata Steel Limited,nifty50,Metals & Mining
+TCS.NS,Tata Consultancy Services Limited,nifty50,Information Technology
+TECHM.NS,Tech Mahindra Limited,nifty50,Information Technology
+TITAN.NS,Titan Company Limited,nifty50,Consumer Durables
+TMPV.NS,Tata Motors Passenger Vehicles Limited,nifty50,Automobile and Auto Components
+TRENT.NS,Trent Limited,nifty50,Consumer Services
+ULTRACEMCO.NS,UltraTech Cement Limited,nifty50,Construction Materials
+360ONE.NS,360 ONE WAM LIMITED,nifty500,Financial Services
+AADHARHFC.NS,Aadhar Housing Finance Limited,nifty500,Financial Services
+AARTIIND.NS,Aarti Industries Limited,nifty500,Chemicals
+AAVAS.NS,Aavas Financiers Limited,nifty500,Financial Services
+ABB.NS,ABB India Limited,nifty500,Capital Goods
+ABBOTINDIA.NS,Abbott India Limited,nifty500,Healthcare
+ABCAPITAL.NS,Aditya Birla Capital Limited,nifty500,Financial Services
+ABDL.NS,Allied Blenders and Distillers Limited,nifty500,Fast Moving Consumer Goods
+ABREL.NS,Aditya Birla Real Estate Limited,nifty500,Realty
+ABSLAMC.NS,Aditya Birla Sun Life AMC Limited,nifty500,Financial Services
+ACC.NS,ACC Limited,nifty500,Construction Materials
+ACE.NS,Action Construction Equipment Limited,nifty500,Capital Goods
+ACMESOLAR.NS,Acme Solar Holdings Limited,nifty500,Power
+ACUTAAS.NS,Acutaas Chemicals Limited,nifty500,Healthcare
+ADANIENSOL.NS,Adani Energy Solutions Limited,nifty500,Power
+ADANIGREEN.NS,Adani Green Energy Limited,nifty500,Power
+ADANIPOWER.NS,Adani Power Limited,nifty500,Power
+AEGISLOG.NS,Aegis Logistics Limited,nifty500,Oil Gas & Consumable Fuels
+AEGISVOPAK.NS,Aegis Vopak Terminals Limited,nifty500,Oil Gas & Consumable Fuels
+AETHER.NS,Aether Industries Limited,nifty500,Chemicals
+AFCONS.NS,Afcons Infrastructure Limited,nifty500,Construction
+AFFLE.NS,Affle 3i Limited,nifty500,Information Technology
+AIAENG.NS,AIA Engineering Limited,nifty500,Capital Goods
+AIIL.NS,Authum Investment & Infrastructure Limited,nifty500,Financial Services
+AJANTPHARM.NS,Ajanta Pharma Limited,nifty500,Healthcare
+ALKEM.NS,Alkem Laboratories Limited,nifty500,Healthcare
+AMBER.NS,Amber Enterprises India Limited,nifty500,Consumer Durables
+AMBUJACEM.NS,Ambuja Cements Limited,nifty500,Construction Materials
+ANANDRATHI.NS,Anand Rathi Wealth Limited,nifty500,Financial Services
+ANANTRAJ.NS,Anant Raj Limited,nifty500,Realty
+ANGELONE.NS,Angel One Limited,nifty500,Financial Services
+ANTHEM.NS,Anthem Biosciences Limited,nifty500,Healthcare
+ANURAS.NS,Anupam Rasayan India Limited,nifty500,Chemicals
+APARINDS.NS,Apar Industries Limited,nifty500,Capital Goods
+APLAPOLLO.NS,APL Apollo Tubes Limited,nifty500,Capital Goods
+APOLLOTYRE.NS,Apollo Tyres Limited,nifty500,Automobile and Auto Components
+APTUS.NS,Aptus Value Housing Finance India Limited,nifty500,Financial Services
+ARE&M.NS,Amara Raja Energy & Mobility Limited,nifty500,Automobile and Auto Components
+ASAHIINDIA.NS,Asahi India Glass Limited,nifty500,Automobile and Auto Components
+ASHOKLEY.NS,Ashok Leyland Limited,nifty500,Capital Goods
+ASTERDM.NS,Aster DM Quality Care Limited,nifty500,Healthcare
+ASTRAL.NS,Astral Limited,nifty500,Capital Goods
+ATGL.NS,Adani Total Gas Limited,nifty500,Oil Gas & Consumable Fuels
+ATHERENERG.NS,Ather Energy Limited,nifty500,Automobile and Auto Components
+ATUL.NS,Atul Limited,nifty500,Chemicals
+AUBANK.NS,AU Small Finance Bank Limited,nifty500,Financial Services
+AUROPHARMA.NS,Aurobindo Pharma Limited,nifty500,Healthcare
+AVANTIFEED.NS,Avanti Feeds Limited,nifty500,Fast Moving Consumer Goods
+AWL.NS,AWL Agri Business Limited,nifty500,Fast Moving Consumer Goods
+AZAD.NS,Azad Engineering Limited,nifty500,Capital Goods
+BAJAJHFL.NS,Bajaj Housing Finance Limited,nifty500,Financial Services
+BAJAJHLDNG.NS,Bajaj Holdings & Investment Limited,nifty500,Financial Services
+BALKRISIND.NS,Balkrishna Industries Limited,nifty500,Automobile and Auto Components
+BALRAMCHIN.NS,Balrampur Chini Mills Limited,nifty500,Fast Moving Consumer Goods
+BANDHANBNK.NS,Bandhan Bank Limited,nifty500,Financial Services
+BANKBARODA.NS,Bank of Baroda,nifty500,Financial Services
+BANKINDIA.NS,Bank of India,nifty500,Financial Services
+BATAINDIA.NS,Bata India Limited,nifty500,Consumer Durables
+BBOX.NS,Black Box Limited,nifty500,Information Technology
+BDL.NS,Bharat Dynamics Limited,nifty500,Capital Goods
+BELRISE.NS,Belrise Industries Limited,nifty500,Automobile and Auto Components
+BEML.NS,BEML Limited,nifty500,Capital Goods
+BERGEPAINT.NS,Berger Paints (I) Limited,nifty500,Consumer Durables
+BHARATCOAL.NS,Bharat Coking Coal Limited,nifty500,Oil Gas & Consumable Fuels
+BHARATFORG.NS,Bharat Forge Limited,nifty500,Automobile and Auto Components
+BHARTIHEXA.NS,Bharti Hexacom Limited,nifty500,Telecommunication
+BHEL.NS,Bharat Heavy Electricals Limited,nifty500,Capital Goods
+BIOCON.NS,Biocon Limited,nifty500,Healthcare
+BLS.NS,BLS International Services Limited,nifty500,Consumer Services
+BLUESTARCO.NS,Blue Star Limited,nifty500,Consumer Durables
+BOSCHLTD.NS,Bosch Limited,nifty500,Automobile and Auto Components
+BPCL.NS,Bharat Petroleum Corporation Limited,nifty500,Oil Gas & Consumable Fuels
+BRIGADE.NS,Brigade Enterprises Limited,nifty500,Realty
+BRITANNIA.NS,Britannia Industries Limited,nifty500,Fast Moving Consumer Goods
+BSOFT.NS,BIRLASOFT LIMITED,nifty500,Information Technology
+CAMS.NS,Computer Age Management Services Limited,nifty500,Financial Services
+CANBK.NS,Canara Bank,nifty500,Financial Services
+CANFINHOME.NS,Can Fin Homes Limited,nifty500,Financial Services
+CANHLIFE.NS,Canara HSBC Life Insurance Company Limited,nifty500,Financial Services
+CAPLIPOINT.NS,Caplin Point Laboratories Limited,nifty500,Healthcare
+CARBORUNIV.NS,Carborundum Universal Limited,nifty500,Capital Goods
+CARTRADE.NS,Cartrade Tech Limited,nifty500,Consumer Services
+CASTROLIND.NS,Castrol India Limited,nifty500,Oil Gas & Consumable Fuels
+CCL.NS,CCL Products (India) Limited,nifty500,Fast Moving Consumer Goods
+CDSL.NS,Central Depository Services (India) Limited,nifty500,Financial Services
+CEATLTD.NS,CEAT Limited,nifty500,Automobile and Auto Components
+CEMPRO.NS,Cemindia Projects Limited,nifty500,Construction
+CENTRALBK.NS,Central Bank of India,nifty500,Financial Services
+CESC.NS,CESC Limited,nifty500,Power
+CGCL.NS,Capri Global Capital Limited,nifty500,Financial Services
+CGPOWER.NS,CG Power and Industrial Solutions Limited,nifty500,Capital Goods
+CHAMBLFERT.NS,Chambal Fertilizers & Chemicals Limited,nifty500,Chemicals
+CHENNPETRO.NS,Chennai Petroleum Corporation Limited,nifty500,Oil Gas & Consumable Fuels
+CHOICEIN.NS,Choice International Limited,nifty500,Financial Services
+CHOLAFIN.NS,Cholamandalam Investment and Finance Company Limited,nifty500,Financial Services
+CHOLAHLDNG.NS,Cholamandalam Financial Holdings Limited,nifty500,Financial Services
+CIEINDIA.NS,CIE Automotive India Limited,nifty500,Automobile and Auto Components
+CLEAN.NS,Clean Science and Technology Limited,nifty500,Chemicals
+CLEANMAX.NS,Clean Max Enviro Energy Solutions Limited,nifty500,Power
+CMPDI.NS,Central Mine Planning & Design Institute Limited,nifty500,Services
+COCHINSHIP.NS,Cochin Shipyard Limited,nifty500,Capital Goods
+COFORGE.NS,Coforge Limited,nifty500,Information Technology
+COHANCE.NS,Cohance Lifesciences Limited,nifty500,Healthcare
+COLPAL.NS,Colgate Palmolive (India) Limited,nifty500,Fast Moving Consumer Goods
+CONCOR.NS,Container Corporation of India Limited,nifty500,Services
+CONCORDBIO.NS,Concord Biotech Limited,nifty500,Healthcare
+COROMANDEL.NS,Coromandel International Limited,nifty500,Chemicals
+CPPLUS.NS,Aditya Infotech Limited,nifty500,Capital Goods
+CRAFTSMAN.NS,Craftsman Automation Limited,nifty500,Automobile and Auto Components
+CREDITACC.NS,CREDITACCESS GRAMEEN LIMITED,nifty500,Financial Services
+CRISIL.NS,Crisil Limited,nifty500,Financial Services
+CROMPTON.NS,Crompton Greaves Consumer Electricals Limited,nifty500,Consumer Durables
+CUB.NS,City Union Bank Limited,nifty500,Financial Services
+CUMMINSIND.NS,Cummins India Limited,nifty500,Capital Goods
+CUPID.NS,Cupid Limited,nifty500,Fast Moving Consumer Goods
+CYIENT.NS,Cyient Limited,nifty500,Information Technology
+DABUR.NS,Dabur India Limited,nifty500,Fast Moving Consumer Goods
+DALBHARAT.NS,Dalmia Bharat Limited,nifty500,Construction Materials
+DATAPATTNS.NS,Data Patterns (India) Limited,nifty500,Capital Goods
+DEEPAKFERT.NS,Deepak Fertilizers and Petrochemicals Corporation Limited,nifty500,Chemicals
+DEEPAKNTR.NS,Deepak Nitrite Limited,nifty500,Chemicals
+DELHIVERY.NS,Delhivery Limited,nifty500,Services
+DEVYANI.NS,Devyani International Limited,nifty500,Consumer Services
+DIVISLAB.NS,Divi's Laboratories Limited,nifty500,Healthcare
+DIXON.NS,Dixon Technologies (India) Limited,nifty500,Consumer Durables
+DLF.NS,DLF Limited,nifty500,Realty
+DMART.NS,Avenue Supermarts Limited,nifty500,Consumer Services
+DOMS.NS,DOMS Industries Limited,nifty500,Fast Moving Consumer Goods
+ECLERX.NS,eClerx Services Limited,nifty500,Services
+EIDPARRY.NS,EID Parry India Limited,nifty500,Fast Moving Consumer Goods
+EIHOTEL.NS,EIH Limited,nifty500,Consumer Services
+ELECON.NS,Elecon Engineering Company Limited,nifty500,Capital Goods
+ELGIEQUIP.NS,Elgi Equipments Limited,nifty500,Capital Goods
+EMAMILTD.NS,Emami Limited,nifty500,Fast Moving Consumer Goods
+EMCURE.NS,Emcure Pharmaceuticals Limited,nifty500,Healthcare
+EMMVEE.NS,Emmvee Photovoltaic Power Limited,nifty500,Capital Goods
+ENDURANCE.NS,Endurance Technologies Limited,nifty500,Automobile and Auto Components
+ENGINERSIN.NS,Engineers India Limited,nifty500,Construction
+ENRIN.NS,Siemens Energy India Limited,nifty500,Capital Goods
+ESCORTS.NS,Escorts Kubota Limited,nifty500,Capital Goods
+EXIDEIND.NS,Exide Industries Limited,nifty500,Automobile and Auto Components
+FACT.NS,Fertilizers and Chemicals Travancore Limited,nifty500,Chemicals
+FEDERALBNK.NS,The Federal Bank  Limited,nifty500,Financial Services
+FINCABLES.NS,Finolex Cables Limited,nifty500,Capital Goods
+FIRSTCRY.NS,Brainbees Solutions Limited,nifty500,Consumer Services
+FIVESTAR.NS,Five-Star Business Finance Limited,nifty500,Financial Services
+FLUOROCHEM.NS,Gujarat Fluorochemicals Limited,nifty500,Chemicals
+FORCEMOT.NS,FORCE MOTORS LTD,nifty500,Automobile and Auto Components
+FORTIS.NS,Fortis Healthcare Limited,nifty500,Healthcare
+FRACTAL.NS,Fractal Analytics Limited,nifty500,Information Technology
+FSL.NS,Firstsource Solutions Limited,nifty500,Services
+GABRIEL.NS,Gabriel India Limited,nifty500,Automobile and Auto Components
+GAIL.NS,GAIL (India) Limited,nifty500,Oil Gas & Consumable Fuels
+GALLANTT.NS,Gallantt Ispat Limited,nifty500,Capital Goods
+GESHIP.NS,The Great Eastern Shipping Company Limited,nifty500,Services
+GICRE.NS,General Insurance Corporation of India,nifty500,Financial Services
+GILLETTE.NS,Gillette India Limited,nifty500,Fast Moving Consumer Goods
+GLAND.NS,Gland Pharma Limited,nifty500,Healthcare
+GLAXO.NS,GlaxoSmithKline Pharmaceuticals Limited,nifty500,Healthcare
+GLENMARK.NS,Glenmark Pharmaceuticals Limited,nifty500,Healthcare
+GMDCLTD.NS,Gujarat Mineral Development Corporation Limited,nifty500,Metals & Mining
+GMRAIRPORT.NS,GMR AIRPORTS LIMITED,nifty500,Services
+GODFRYPHLP.NS,Godfrey Phillips India Limited,nifty500,Fast Moving Consumer Goods
+GODREJCP.NS,Godrej Consumer Products Limited,nifty500,Fast Moving Consumer Goods
+GODREJIND.NS,Godrej Industries Limited,nifty500,Diversified
+GODREJPROP.NS,Godrej Properties Limited,nifty500,Realty
+GPIL.NS,Godawari Power And Ispat limited,nifty500,Capital Goods
+GRANULES.NS,Granules India Limited,nifty500,Healthcare
+GRAPHITE.NS,Graphite India Limited,nifty500,Capital Goods
+GRAVITA.NS,Gravita India Limited,nifty500,Metals & Mining
+GROWW.NS,Billionbrains Garage Ventures Limited,nifty500,Financial Services
+GRSE.NS,Garden Reach Shipbuilders & Engineers Limited,nifty500,Capital Goods
+GVT&D.NS,GE Vernova T&D India Limited,nifty500,Capital Goods
+HAL.NS,Hindustan Aeronautics Limited,nifty500,Capital Goods
+HAVELLS.NS,Havells India Limited,nifty500,Consumer Durables
+HBLENGINE.NS,HBL Engineering Limited,nifty500,Capital Goods
+HDBFS.NS,HDB Financial Services Limited,nifty500,Financial Services
+HDFCAMC.NS,HDFC Asset Management Company Limited,nifty500,Financial Services
+HEGAM.NS,HEG Advanced Materials Limited,nifty500,Capital Goods
+HEROMOTOCO.NS,Hero MotoCorp Limited,nifty500,Automobile and Auto Components
+HEXT.NS,Hexaware Technologies Limited,nifty500,Information Technology
+HINDCOPPER.NS,Hindustan Copper Limited,nifty500,Metals & Mining
+HINDPETRO.NS,Hindustan Petroleum Corporation Limited,nifty500,Oil Gas & Consumable Fuels
+HINDZINC.NS,Hindustan Zinc Limited,nifty500,Metals & Mining
+HOMEFIRST.NS,Home First Finance Company India Limited,nifty500,Financial Services
+HONASA.NS,Honasa Consumer Limited,nifty500,Fast Moving Consumer Goods
+HONAUT.NS,Honeywell Automation India Limited,nifty500,Capital Goods
+HSCL.NS,Himadri Speciality Chemical Limited,nifty500,Chemicals
+HUDCO.NS,Housing & Urban Development Corporation Limited,nifty500,Financial Services
+HYUNDAI.NS,Hyundai Motor India Limited,nifty500,Automobile and Auto Components
+ICICIAMC.NS,ICICI Prudential Asset Management Company Limited,nifty500,Financial Services
+ICICIGI.NS,ICICI Lombard General Insurance Company Limited,nifty500,Financial Services
+ICICILIFE.NS,ICICI Life Insurance Limited,nifty500,Financial Services
+IDBI.NS,IDBI Bank Limited,nifty500,Financial Services
+IDEA.NS,Vodafone Idea Limited,nifty500,Telecommunication
+IDFCFIRSTB.NS,IDFC First Bank Limited,nifty500,Financial Services
+IEX.NS,Indian Energy Exchange Limited,nifty500,Financial Services
+IFCI.NS,IFCI Limited,nifty500,Financial Services
+IGIL.NS,International Gemological Institute Limited,nifty500,Services
+IGL.NS,Indraprastha Gas Limited,nifty500,Oil Gas & Consumable Fuels
+IIFL.NS,IIFL Finance Limited,nifty500,Financial Services
+IKS.NS,Inventurus Knowledge Solutions Limited,nifty500,Information Technology
+INDHOTEL.NS,The Indian Hotels Company Limited,nifty500,Consumer Services
+INDIACEM.NS,The India Cements Limited,nifty500,Construction Materials
+INDIAMART.NS,Indiamart Intermesh Limited,nifty500,Consumer Services
+INDIANB.NS,Indian Bank,nifty500,Financial Services
+INDUSINDBK.NS,IndusInd Bank Limited,nifty500,Financial Services
+INDUSTOWER.NS,Indus Towers Limited,nifty500,Telecommunication
+INOXINDIA.NS,INOX India Limited,nifty500,Capital Goods
+INOXWIND.NS,Inox Wind Limited,nifty500,Capital Goods
+INTELLECT.NS,Intellect Design Arena Limited,nifty500,Information Technology
+IOB.NS,Indian Overseas Bank,nifty500,Financial Services
+IOC.NS,Indian Oil Corporation Limited,nifty500,Oil Gas & Consumable Fuels
+IPCALAB.NS,IPCA Laboratories Limited,nifty500,Healthcare
+IRB.NS,IRB Infrastructure Developers Limited,nifty500,Construction
+IRCON.NS,Ircon International Limited,nifty500,Construction
+IRCTC.NS,Indian Railway Catering And Tourism Corporation Limited,nifty500,Consumer Services
+IREDA.NS,Indian Renewable Energy Development Agency Limited,nifty500,Financial Services
+IRFC.NS,Indian Railway Finance Corporation Limited,nifty500,Financial Services
+ITCHOTELS.NS,ITC Hotels Limited,nifty500,Consumer Services
+ITI.NS,ITI Limited,nifty500,Telecommunication
+J&KBANK.NS,The Jammu & Kashmir Bank Limited,nifty500,Financial Services
+JAINREC.NS,Jain Resource Recycling Limited,nifty500,Metals & Mining
+JBMA.NS,JBM Auto Limited,nifty500,Automobile and Auto Components
+JINDALSAW.NS,Jindal Saw Limited,nifty500,Capital Goods
+JINDALSTEL.NS,JINDAL STEEL LIMITED,nifty500,Metals & Mining
+JKCEMENT.NS,JK Cement Limited,nifty500,Construction Materials
+JKTYRE.NS,JK Tyre & Industries Limited,nifty500,Automobile and Auto Components
+JMFINANCIL.NS,JM Financial Limited,nifty500,Financial Services
+JPPOWER.NS,Jaiprakash Power Ventures Limited,nifty500,Power
+JSL.NS,Jindal Stainless Limited,nifty500,Metals & Mining
+JSWCEMENT.NS,JSW Cement Limited,nifty500,Construction Materials
+JSWENERGY.NS,JSW Energy Limited,nifty500,Power
+JSWINFRA.NS,JSW Infrastructure Limited,nifty500,Services
+JUBLFOOD.NS,Jubilant Foodworks Limited,nifty500,Consumer Services
+JUBLINGREA.NS,Jubilant Ingrevia Limited,nifty500,Chemicals
+JWL.NS,Jupiter Wagons Limited,nifty500,Capital Goods
+JYOTICNC.NS,Jyoti CNC Automation Limited,nifty500,Capital Goods
+KAJARIACER.NS,Kajaria Ceramics Limited,nifty500,Consumer Durables
+KALYANKJIL.NS,Kalyan Jewellers India Limited,nifty500,Consumer Durables
+KARURVYSYA.NS,Karur Vysya Bank Limited,nifty500,Financial Services
+KAYNES.NS,Kaynes Technology India Limited,nifty500,Capital Goods
+KEC.NS,KEC International Limited,nifty500,Construction
+KEI.NS,KEI Industries Limited,nifty500,Capital Goods
+KFINTECH.NS,Kfin Technologies Limited,nifty500,Financial Services
+KIMS.NS,Krishna Institute of Medical Sciences Limited,nifty500,Healthcare
+KIRLOSBROS.NS,Kirloskar Brothers Limited,nifty500,Capital Goods
+KIRLOSENG.NS,Kirloskar Oil Engines Limited,nifty500,Capital Goods
+KPIL.NS,Kalpataru Projects International Limited,nifty500,Construction
+KPITTECH.NS,KPIT Technologies Limited,nifty500,Information Technology
+KPRMILL.NS,K.P.R. Mill Limited,nifty500,Textiles
+KSB.NS,Ksb Limited,nifty500,Capital Goods
+LALPATHLAB.NS,Dr. Lal Path Labs Ltd.,nifty500,Healthcare
+LAURUSLABS.NS,Laurus Labs Limited,nifty500,Healthcare
+LEMONTREE.NS,Lemon Tree Hotels Limited,nifty500,Consumer Services
+LENSKART.NS,Lenskart Solutions Limited,nifty500,Consumer Services
+LGEINDIA.NS,LG Electronics India Limited,nifty500,Consumer Durables
+LICHSGFIN.NS,LIC Housing Finance Limited,nifty500,Financial Services
+LICI.NS,Life Insurance Corporation Of India,nifty500,Financial Services
+LINDEINDIA.NS,Linde India Limited,nifty500,Chemicals
+LLOYDSME.NS,Lloyds Metals And Energy Limited,nifty500,Metals & Mining
+LODHA.NS,Lodha Developers Limited,nifty500,Realty
+LTF.NS,L&T Finance Limited,nifty500,Financial Services
+LTFOODS.NS,LT Foods Limited,nifty500,Fast Moving Consumer Goods
+LTM.NS,LTM Limited,nifty500,Information Technology
+LTTS.NS,L&T Technology Services Limited,nifty500,Information Technology
+LUPIN.NS,Lupin Limited,nifty500,Healthcare
+M&MFIN.NS,Mahindra & Mahindra Financial Services Limited,nifty500,Financial Services
+MAHABANK.NS,Bank of Maharashtra,nifty500,Financial Services
+MANAPPURAM.NS,Manappuram Finance Limited,nifty500,Financial Services
+MANKIND.NS,Mankind Pharma Limited,nifty500,Healthcare
+MARICO.NS,Marico Limited,nifty500,Fast Moving Consumer Goods
+MAZDOCK.NS,Mazagon Dock Shipbuilders Limited,nifty500,Capital Goods
+MCX.NS,Multi Commodity Exchange of India Limited,nifty500,Financial Services
+MEDANTA.NS,Global Health Limited,nifty500,Healthcare
+MEESHO.NS,Meesho Limited,nifty500,Consumer Services
+MFSL.NS,Max Financial Services Limited,nifty500,Financial Services
+MGL.NS,Mahanagar Gas Limited,nifty500,Oil Gas & Consumable Fuels
+MINDACORP.NS,Minda Corporation Limited,nifty500,Automobile and Auto Components
+MMTC.NS,MMTC Limited,nifty500,Services
+MOTHERSON.NS,Samvardhana Motherson International Limited,nifty500,Automobile and Auto Components
+MOTILALOFS.NS,Motilal Oswal Financial Services Limited,nifty500,Financial Services
+MPHASIS.NS,MphasiS Limited,nifty500,Information Technology
+MRF.NS,MRF Limited,nifty500,Automobile and Auto Components
+MRPL.NS,Mangalore Refinery and Petrochemicals Limited,nifty500,Oil Gas & Consumable Fuels
+MSUMI.NS,Motherson Sumi Wiring India Limited,nifty500,Automobile and Auto Components
+MTARTECH.NS,Mtar Technologies Limited,nifty500,Capital Goods
+MUTHOOTFIN.NS,Muthoot Finance Limited,nifty500,Financial Services
+NAM-INDIA.NS,Nippon Life India Asset Management Limited,nifty500,Financial Services
+NATCOPHARM.NS,Natco Pharma Limited,nifty500,Healthcare
+NATIONALUM.NS,National Aluminium Company Limited,nifty500,Metals & Mining
+NAUKRI.NS,Info Edge (India) Limited,nifty500,Consumer Services
+NAVA.NS,NAVA LIMITED,nifty500,Power
+NAVINFLUOR.NS,Navin Fluorine International Limited,nifty500,Chemicals
+NBCC.NS,NBCC (India) Limited,nifty500,Construction
+NCC.NS,NCC Limited,nifty500,Construction
+NETWEB.NS,Netweb Technologies India Limited,nifty500,Information Technology
+NEULANDLAB.NS,Neuland Laboratories Limited,nifty500,Healthcare
+NH.NS,Narayana Hrudayalaya Ltd.,nifty500,Healthcare
+NHPC.NS,NHPC Limited,nifty500,Power
+NIACL.NS,The New India Assurance Company Limited,nifty500,Financial Services
+NLCINDIA.NS,NLC India Limited,nifty500,Power
+NMDC.NS,NMDC Limited,nifty500,Metals & Mining
+NSLNISP.NS,NMDC Steel Limited,nifty500,Metals & Mining
+NTPCGREEN.NS,NTPC Green Energy Limited,nifty500,Power
+NUVAMA.NS,Nuvama Wealth Management Limited,nifty500,Financial Services
+NUVOCO.NS,Nuvoco Vistas Corporation Limited,nifty500,Construction Materials
+NYKAA.NS,FSN E-Commerce Ventures Limited,nifty500,Consumer Services
+OBEROIRLTY.NS,Oberoi Realty Limited,nifty500,Realty
+OFSS.NS,Oracle Financial Services Software Limited,nifty500,Information Technology
+OIL.NS,Oil India Limited,nifty500,Oil Gas & Consumable Fuels
+OLAELEC.NS,Ola Electric Mobility Limited,nifty500,Automobile and Auto Components
+OLECTRA.NS,Olectra Greentech Limited,nifty500,Automobile and Auto Components
+ONESOURCE.NS,Onesource Specialty Pharma Limited,nifty500,Healthcare
+PAGEIND.NS,Page Industries Limited,nifty500,Textiles
+PARADEEP.NS,Paradeep Phosphates Limited,nifty500,Chemicals
+PATANJALI.NS,Patanjali Foods Limited,nifty500,Fast Moving Consumer Goods
+PAYTM.NS,One 97 Communications Limited,nifty500,Financial Services
+PCBL.NS,PCBL Chemical Limited,nifty500,Chemicals
+PERSISTENT.NS,Persistent Systems Limited,nifty500,Information Technology
+PETRONET.NS,Petronet LNG Limited,nifty500,Oil Gas & Consumable Fuels
+PFC.NS,Power Finance Corporation Limited,nifty500,Financial Services
+PFOCUS.NS,Prime Focus Limited,nifty500,Media Entertainment & Publication
+PGEL.NS,PG Electroplast Limited,nifty500,Consumer Durables
+PHOENIXLTD.NS,The Phoenix Mills Limited,nifty500,Realty
+PIDILITIND.NS,Pidilite Industries Limited,nifty500,Chemicals
+PIIND.NS,PI Industries Limited,nifty500,Chemicals
+PINELABS.NS,Pine Labs Limited,nifty500,Financial Services
+PIRAMALFIN.NS,Piramal Finance Limited,nifty500,Financial Services
+PNB.NS,Punjab National Bank,nifty500,Financial Services
+PNBHOUSING.NS,PNB Housing Finance Limited,nifty500,Financial Services
+POLICYBZR.NS,PB Fintech Limited,nifty500,Financial Services
+POLYCAB.NS,Polycab India Limited,nifty500,Capital Goods
+POLYMED.NS,Poly Medicure Limited,nifty500,Healthcare
+POONAWALLA.NS,Poonawalla Fincorp Limited,nifty500,Financial Services
+POWERINDIA.NS,Hitachi Energy India Limited,nifty500,Capital Goods
+PPLPHARMA.NS,Piramal Pharma Limited,nifty500,Healthcare
+PREMIERENE.NS,Premier Energies Limited,nifty500,Capital Goods
+PRESTIGE.NS,Prestige Estates Projects Limited,nifty500,Realty
+PRIVISCL.NS,Privi Speciality Chemicals Limited,nifty500,Chemicals
+PTCIL.NS,PTC Industries Limited,nifty500,Capital Goods
+PVRINOX.NS,PVR INOX Limited,nifty500,Media Entertainment & Publication
+PWL.NS,Physicswallah Limited,nifty500,Consumer Services
+RADICO.NS,Radico Khaitan Limited,nifty500,Fast Moving Consumer Goods
+RAILTEL.NS,Railtel Corporation Of India Limited,nifty500,Telecommunication
+RAINBOW.NS,Rainbow Childrens Medicare Limited,nifty500,Healthcare
+RAMCOCEM.NS,The Ramco Cements Limited,nifty500,Construction Materials
+RBLBANK.NS,RBL Bank Limited,nifty500,Financial Services
+RECLTD.NS,REC Limited,nifty500,Financial Services
+REDINGTON.NS,Redington Limited,nifty500,Services
+RHIM.NS,RHI MAGNESITA INDIA LIMITED,nifty500,Capital Goods
+RITES.NS,RITES Limited,nifty500,Construction
+RKFORGE.NS,Ramkrishna Forgings Limited,nifty500,Automobile and Auto Components
+RPOWER.NS,Reliance Power Limited,nifty500,Power
+RRKABEL.NS,R R Kabel Limited,nifty500,Capital Goods
+RUBICON.NS,Rubicon Research Limited,nifty500,Healthcare
+RVNL.NS,Rail Vikas Nigam Limited,nifty500,Construction
+SAGILITY.NS,SAGILITY LIMITED,nifty500,Information Technology
+SAIL.NS,Steel Authority of India Limited,nifty500,Metals & Mining
+SAILIFE.NS,Sai Life Sciences Limited,nifty500,Healthcare
+SAMMAANCAP.NS,Sammaan Capital Limited,nifty500,Financial Services
+SANSERA.NS,Sansera Engineering Limited,nifty500,Automobile and Auto Components
+SARDAEN.NS,Sarda Energy & Minerals Limited,nifty500,Metals & Mining
+SBICARD.NS,SBI Cards and Payment Services Limited,nifty500,Financial Services
+SCHAEFFLER.NS,Schaeffler India Limited,nifty500,Automobile and Auto Components
+SCHNEIDER.NS,Schneider Electric Infrastructure Limited,nifty500,Capital Goods
+SCI.NS,Shipping Corporation Of India Limited,nifty500,Services
+SHREECEM.NS,SHREE CEMENT LIMITED,nifty500,Construction Materials
+SHRIPISTON.NS,SPR Auto Technologies Limited,nifty500,Automobile and Auto Components
+SHYAMMETL.NS,Shyam Metalics and Energy Limited,nifty500,Capital Goods
+SIEMENS.NS,Siemens Limited,nifty500,Capital Goods
+SIGNATURE.NS,Signatureglobal (India) Limited,nifty500,Realty
+SJVN.NS,SJVN Limited,nifty500,Power
+SOBHA.NS,Sobha Limited,nifty500,Realty
+SOLARINDS.NS,Solar Industries India Limited,nifty500,Chemicals
+SONACOMS.NS,Sona BLW Precision Forgings Limited,nifty500,Automobile and Auto Components
+SRF.NS,SRF Limited,nifty500,Chemicals
+STARHEALTH.NS,Star Health and Allied Insurance Company Limited,nifty500,Financial Services
+SUMICHEM.NS,Sumitomo Chemical India Limited,nifty500,Chemicals
+SUNDARMFIN.NS,Sundaram Finance Limited,nifty500,Financial Services
+SUNTV.NS,Sun TV Network Limited,nifty500,Media Entertainment & Publication
+SUPREMEIND.NS,Supreme Industries Limited,nifty500,Capital Goods
+SUZLON.NS,Suzlon Energy Limited,nifty500,Capital Goods
+SWANCORP.NS,SWAN CORP LIMITED,nifty500,Chemicals
+SWIGGY.NS,Swiggy Limited,nifty500,Consumer Services
+SYNGENE.NS,Syngene International Limited,nifty500,Healthcare
+SYRMA.NS,Syrma SGS Technology Limited,nifty500,Capital Goods
+TARIL.NS,Transformers And Rectifiers (India) Limited,nifty500,Capital Goods
+TATACAP.NS,Tata Capital Limited,nifty500,Financial Services
+TATACHEM.NS,Tata Chemicals Limited,nifty500,Chemicals
+TATACOMM.NS,Tata Communications Limited,nifty500,Telecommunication
+TATAELXSI.NS,Tata Elxsi Limited,nifty500,Information Technology
+TATAINVEST.NS,Tata Investment Corporation Limited,nifty500,Financial Services
+TATAPOWER.NS,Tata Power Company Limited,nifty500,Power
+TATATECH.NS,Tata Technologies Limited,nifty500,Information Technology
+TBOTEK.NS,TBO Tek Limited,nifty500,Consumer Services
+TDPOWERSYS.NS,TD Power Systems Limited,nifty500,Capital Goods
+TECHNOE.NS,Techno Electric & Engineering Company Limited,nifty500,Construction
+TEGA.NS,Tega Industries Limited,nifty500,Capital Goods
+TEJASNET.NS,Tejas Networks Limited,nifty500,Telecommunication
+TENNIND.NS,Tenneco Clean Air India Limited,nifty500,Automobile and Auto Components
+THANGAMAYL.NS,Thangamayil Jewellery Limited,nifty500,Consumer Durables
+THERMAX.NS,Thermax Limited,nifty500,Capital Goods
+TIINDIA.NS,Tube Investments of India Limited,nifty500,Automobile and Auto Components
+TIMKEN.NS,Timken India Limited,nifty500,Capital Goods
+TITAGARH.NS,TITAGARH RAIL SYSTEMS LIMITED,nifty500,Capital Goods
+TMCV.NS,Tata Motors Limited,nifty500,Capital Goods
+TORNTPHARM.NS,Torrent Pharmaceuticals Limited,nifty500,Healthcare
+TORNTPOWER.NS,Torrent Power Limited,nifty500,Power
+TRIDENT.NS,Trident Limited,nifty500,Textiles
+TRITURBINE.NS,Triveni Turbine Limited,nifty500,Capital Goods
+TTML.NS,Tata Teleservices (Maharashtra) Limited,nifty500,Telecommunication
+TVSMOTOR.NS,TVS Motor Company Limited,nifty500,Automobile and Auto Components
+UBL.NS,United Breweries Limited,nifty500,Fast Moving Consumer Goods
+UCOBANK.NS,UCO Bank,nifty500,Financial Services
+UNIONBANK.NS,Union Bank of India,nifty500,Financial Services
+UNITDSPR.NS,United Spirits Limited,nifty500,Fast Moving Consumer Goods
+UNOMINDA.NS,UNO Minda Limited,nifty500,Automobile and Auto Components
+UPL.NS,UPL Limited,nifty500,Chemicals
+URBANCO.NS,Urban Company Limited,nifty500,Consumer Services
+USHAMART.NS,Usha Martin Limited,nifty500,Capital Goods
+UTIAMC.NS,UTI Asset Management Company Limited,nifty500,Financial Services
+VAML.NS,Vedanta Aluminium Metal Limited,nifty500,Metals & Mining
+VBL.NS,Varun Beverages Limited,nifty500,Fast Moving Consumer Goods
+VEDL.NS,Vedanta Limited,nifty500,Metals & Mining
+VEDPOWER.NS,Vedanta Power Limited,nifty500,Power
+VIJAYA.NS,Vijaya Diagnostic Centre Limited,nifty500,Healthcare
+VISL.NS,Vedanta Iron and Steel Limited,nifty500,Metals & Mining
+VMM.NS,Vishal Mega Mart Limited,nifty500,Consumer Services
+VOGL.NS,Vedanta Oil and Gas Limited,nifty500,Oil Gas & Consumable Fuels
+VOLTAS.NS,Voltas Limited,nifty500,Consumer Durables
+VTL.NS,Vardhman Textiles Limited,nifty500,Textiles
+WAAREEENER.NS,Waaree Energies Limited,nifty500,Capital Goods
+WELCORP.NS,Welspun Corp Limited,nifty500,Capital Goods
+WELSPUNLIV.NS,Welspun Living Limited,nifty500,Textiles
+WHIRLPOOL.NS,Whirlpool of India Limited,nifty500,Consumer Durables
+WIPRO.NS,Wipro Limited,nifty500,Information Technology
+WOCKPHARMA.NS,Wockhardt Limited,nifty500,Healthcare
+YESBANK.NS,Yes Bank Limited,nifty500,Financial Services
+ZEEL.NS,Zee Entertainment Enterprises Limited,nifty500,Media Entertainment & Publication
+ZENSARTECH.NS,Zensar Technologies Limited,nifty500,Information Technology
+ZENTEC.NS,Zen Technologies Limited,nifty500,Capital Goods
+ZFCVINDIA.NS,ZF Commercial Vehicle Control Systems India Limited,nifty500,Automobile and Auto Components
+ZYDUSLIFE.NS,Zydus Lifesciences Limited,nifty500,Healthcare
+ZYDUSWELL.NS,Zydus Wellness Limited,nifty500,Fast Moving Consumer Goods
+20MICRONS.NS,20 Microns Limited,nse_eq,
+3BBLACKBIO.NS,3B Blackbio Dx Limited,nse_eq,
+3IINFOLTD.NS,3i Infotech Limited,nse_eq,
+3MINDIA.NS,3M India Limited,nse_eq,
+3PLAND.NS,3P Land Holdings Limited,nse_eq,
+5PAISA.NS,5Paisa Capital Limited,nse_eq,
+63MOONS.NS,63 moons technologies limited,nse_eq,
+A2ZINFRA.NS,A2Z Infra Engineering Limited,nse_eq,
+AAATECH.NS,AAA Technologies Limited,nse_eq,
+AAKASH.NS,Aakash Exploration Services Limited,nse_eq,
+AAREYDRUGS.NS,Aarey Drugs & Pharmaceuticals Limited,nse_eq,
+AARNAV.NS,Aarnav Fashions Limited,nse_eq,
+AARON.NS,Aaron Industries Limited,nse_eq,
+AARTECH.NS,Aartech Solonics Limited,nse_eq,
+AARTIDRUGS.NS,Aarti Drugs Limited,nse_eq,
+AARTIPHARM.NS,Aarti Pharmalabs Limited,nse_eq,
+AARTISURF.NS,Aarti Surfactants Limited,nse_eq,
+AARVI.NS,Aarvi Encon Limited,nse_eq,
+AASTHA.NS,Aastha Spintex Limited,nse_eq,
+ABANSENT.NS,Abans Enterprises Limited,nse_eq,
+ABCIND.NS,ABC Industries India Limited,nse_eq,
+ABFRL.NS,Aditya Birla Fashion and Retail Limited,nse_eq,
+ABINFRA.NS,A B Infrabuild Limited,nse_eq,
+ABLBL.NS,Aditya Birla Lifestyle Brands Limited,nse_eq,
+ABMKNO.NS,ABM Knowledgeware Limited,nse_eq,
+ACCELYA.NS,Accelya Solutions India Limited,nse_eq,
+ACCURACY.NS,Accuracy Shipping Limited,nse_eq,
+ACEINTEG.NS,Ace Integrated Solutions Limited,nse_eq,
+ACEVECTOR.NS,AceVector Limited,nse_eq,
+ACGL.NS,Automobile Corporation of Goa Limited,nse_eq,
+ACI.NS,Archean Chemical Industries Limited,nse_eq,
+ACL.NS,Andhra Cements Limited,nse_eq,
+ADDIND.NS,Addi Industries Limited,nse_eq,
+ADFFOODS.NS,ADF Foods Limited,nse_eq,
+ADL.NS,Archidply Decor Limited,nse_eq,
+ADOR.NS,Ador Welding Limited,nse_eq,
+ADROITIND.NS,Adroit Industries (India) Limited,nse_eq,
+ADSL.NS,Allied Digital Services Limited,nse_eq,
+ADVAIT.NS,Advait Energy Transitions Limited,nse_eq,
+ADVANCE.NS,Advance Agrolife Limited,nse_eq,
+ADVANIHOTR.NS,Advani Hotels & Resorts (India) Limited,nse_eq,
+ADVENTHTL.NS,Advent Hotels International Limited,nse_eq,
+ADVENZYMES.NS,Advanced Enzyme Technologies Limited,nse_eq,
+ADVIKCA.NS,Advik Capital Limited,nse_eq,
+AEPL.NS,Artemis Electricals and Projects Limited,nse_eq,
+AEQUS.NS,Aequs Limited,nse_eq,
+AEROENTER.NS,Aeroflex Enterprises Limited,nse_eq,
+AEROFLEX.NS,Aeroflex Industries Limited,nse_eq,
+AERONEU.NS,Aeroflex Neu Limited,nse_eq,
+AEROPLANE.NS,Amir Chand Jagdish Kumar (Exports) Limited,nse_eq,
+AFIL.NS,Akme Fintrade (India) Limited,nse_eq,
+AFSL.NS,Abans Financial Services Limited,nse_eq,
+AGARIND.NS,Agarwal Industrial Corporation Limited,nse_eq,
+AGARWALEYE.NS,Dr. Agarwal's Health Care Limited,nse_eq,
+AGI.NS,AGI Greenpac Limited,nse_eq,
+AGIIL.NS,Agi Infra Limited,nse_eq,
+AGL.NS,Allcargo Global Limited,nse_eq,
+AGRITECH.NS,Agri-Tech (India) Limited,nse_eq,
+AGROPHOS.NS,Agro Phos India Limited,nse_eq,
+AHCL.NS,Anlon Healthcare Limited,nse_eq,
+AHLADA.NS,Ahlada Engineers Limited,nse_eq,
+AHLEAST.NS,Asian Hotels (East) Limited,nse_eq,
+AHLUCONT.NS,Ahluwalia Contracts (India) Limited,nse_eq,
+AIRAN.NS,Airan Limited,nse_eq,
+AIROLAM.NS,Airo Lam limited,nse_eq,
+AJAXENGG.NS,Ajax Engineering Limited,nse_eq,
+AJMERA.NS,Ajmera Realty & Infra India Limited,nse_eq,
+AJOONI.NS,Ajooni Biotech Limited,nse_eq,
+AKASH.NS,Akash Infra-Projects Limited,nse_eq,
+AKCAPIT.NS,AK Capital Services Limited,nse_eq,
+AKG.NS,Akg Exim Limited,nse_eq,
+AKSHAR.NS,Akshar Spintex Limited,nse_eq,
+AKSHARCHEM.NS,AksharChem India Limited,nse_eq,
+AKUMS.NS,Akums Drugs and Pharmaceuticals Limited,nse_eq,
+ALANKIT.NS,Alankit Limited,nse_eq,
+ALBERTDAVD.NS,Albert David Limited,nse_eq,
+ALEMBICLTD.NS,Alembic Limited,nse_eq,
+ALFREDHE.NS,Alfred Herbert India Limited,nse_eq,
+ALGOQUANT.NS,Algoquant Fintech Limited,nse_eq,
+ALICON.NS,Alicon Castalloy Limited,nse_eq,
+ALIVUS.NS,Alivus Life Sciences Limited,nse_eq,
+ALKYLAMINE.NS,Alkyl Amines Chemicals Limited,nse_eq,
+ALLCARGO.NS,Allcargo Logistics Limited,nse_eq,
+ALLDIGI.NS,Alldigi Tech Limited,nse_eq,
+ALLTIME.NS,All Time Plastics Limited,nse_eq,
+ALOKINDS.NS,Alok Industries Limited,nse_eq,
+ALPA.NS,Alpa Laboratories Limited,nse_eq,
+ALPHAGEO.NS,Alphageo (India) Limited,nse_eq,
+ALPINETEX.NS,Alpine Texworld Limited,nse_eq,
+AMAGI.NS,Amagi Media Labs Limited,nse_eq,
+AMAL.NS,Amal Limited,nse_eq,
+AMANTA.NS,Amanta Healthcare Limited,nse_eq,
+AMARJOTHI.NS,Amarjothi Spinning Mills Limited,nse_eq,
+AMBALALSA.NS,Ambalal Sarabhai Enterprises Limited,nse_eq,
+AMBICAAGAR.NS,Ambica Agarbathies & Aroma industries Limited,nse_eq,
+AMBIKCO.NS,Ambika Cotton Mills Limited,nse_eq,
+AMJLAND.NS,Amj Land Holdings Limited,nse_eq,
+AMNPLST.NS,Amines & Plasticizers Limited,nse_eq,
+AMRUTANJAN.NS,Amrutanjan Health Care Limited,nse_eq,
+ANDHRAPAP.NS,ANDHRA PAPER LIMITED,nse_eq,
+ANDHRSUGAR.NS,The Andhra Sugars Limited,nse_eq,
+ANDREWYU.NS,Andrew Yule & Company Limited,nse_eq,
+ANIKINDS.NS,Anik Industries Limited,nse_eq,
+ANNAPURNA.NS,Annapurna Swadisht Limited,nse_eq,
+ANNU.NS,Annu Projects Limited,nse_eq,
+ANSALBU.NS,Ansal Buildwell Limited,nse_eq,
+ANTELOPUS.NS,Antelopus Selan Energy Limited,nse_eq,
+ANTGRAPHIC.NS,Antarctica Limited,nse_eq,
+ANUHPHR.NS,Anuh Pharma Limited,nse_eq,
+ANUP.NS,The Anup Engineering Limited,nse_eq,
+AONESTEELS.NS,A-One Steels India Limited,nse_eq,
+APCL.NS,Anjani Portland Cement Limited,nse_eq,
+APCOTEXIND.NS,Apcotex Industries Limited,nse_eq,
+APEX.NS,Apex Frozen Foods Limited,nse_eq,
+APLLTD.NS,Alembic Pharmaceuticals Limited,nse_eq,
+APOLLO.NS,Apollo Micro Systems Limited,nse_eq,
+APOLLOPIPE.NS,Apollo Pipes Limited,nse_eq,
+APOLSINHOT.NS,Apollo Sindoori Hotels Limited,nse_eq,
+APOORVA.NS,Apoorva Leasing Finance and Investment Company Limited,nse_eq,
+APTECHT.NS,Aptech Limited,nse_eq,
+AQYLON.NS,Aqylon Nexus Limited,nse_eq,
+ARCHIDPLY.NS,Archidply Industries Limited,nse_eq,
+ARCHIES.NS,Archies Limited,nse_eq,
+ARCIL.NS,Asset Reconstruction Company (India) Limited,nse_eq,
+ARCL.NS,ARCL Organics Limited,nse_eq,
+ARDEE.NS,Ardee Industries Limited,nse_eq,
+ARFIN.NS,Arfin India Limited,nse_eq,
+ARHAM.NS,Arham Technologies Limited,nse_eq,
+ARIHANT.NS,Arihant Foundations & Housing Limited,nse_eq,
+ARIHANTCAP.NS,Arihant Capital Markets Limited,nse_eq,
+ARIHANTSUP.NS,Arihant Superstructures Limited,nse_eq,
+ARIS.NS,Arisinfra Solutions Limited,nse_eq,
+ARKADE.NS,Arkade Developers Limited,nse_eq,
+ARMANFIN.NS,Arman Financial Services Limited,nse_eq,
+ARMEE.NS,ArMee Infotech Limited,nse_eq,
+AROGRANITE.NS,Aro Granite Industries Limited,nse_eq,
+ARROWGREEN.NS,Arrow Greentech Limited,nse_eq,
+ARSSBL.NS,Anand Rathi Share and Stock Brokers Limited,nse_eq,
+ARTEMISMED.NS,Artemis Medicare Services Limited,nse_eq,
+ARTNIRMAN.NS,Art Nirman Limited,nse_eq,
+ARVIND.NS,Arvind Limited,nse_eq,
+ARVINDFASN.NS,Arvind Fashions Limited,nse_eq,
+ARVSMART.NS,Arvind SmartSpaces Limited,nse_eq,
+ARYAMAN.NS,Aryaman Financial Services Limited,nse_eq,
+ASAHISONG.NS,Asahi Songwon Colors Limited,nse_eq,
+ASAL.NS,Automotive Stampings and Assemblies Limited,nse_eq,
+ASALCBR.NS,Associated Alcohols & Breweries Ltd.,nse_eq,
+ASHAPURMIN.NS,Ashapura Minechem Limited,nse_eq,
+ASHIANA.NS,Ashiana Housing Limited,nse_eq,
+ASHIKAG.NS,Ashika Global Securities Limited,nse_eq,
+ASHIMASYN.NS,Ashima Limited,nse_eq,
+ASHOKA.NS,Ashoka Buildcon Limited,nse_eq,
+ASHOKAMET.NS,Ashoka Metcast Limited,nse_eq,
+ASIANENE.NS,Asian Energy Services Limited,nse_eq,
+ASIANHOTNR.NS,Asian Hotels (North) Limited,nse_eq,
+ASIANTILES.NS,Asian Granito India Limited,nse_eq,
+ASIANTNE.NS,Asian Tea & Exports Limited,nse_eq,
+ASKAUTOLTD.NS,ASK Automotive Limited,nse_eq,
+ASMS.NS,Avio Smart Market Stack Limited,nse_eq,
+ASPINWALL.NS,Aspinwall and Company Limited,nse_eq,
+ASSAMENT.NS,Assam Entrade Limited,nse_eq,
+ASTAR.NS,Asian Star Company Limited,nse_eq,
+ASTEC.NS,Astec LifeSciences Limited,nse_eq,
+ASTRAMICRO.NS,Astra Microwave Products Limited,nse_eq,
+ASTRAZEN.NS,AstraZeneca Pharma India Limited,nse_eq,
+ATALREAL.NS,Atal Realtech Limited,nse_eq,
+ATAM.NS,Atam Valves Limited,nse_eq,
+ATL.NS,Allcargo Terminals Limited,nse_eq,
+ATLANTAELE.NS,Atlanta Electricals Limited,nse_eq,
+ATLASCYCLE.NS,Atlas Cycles (Haryana) Limited,nse_eq,
+ATULAUTO.NS,Atul Auto Limited,nse_eq,
+AUGMONT.NS,Augmont Enterprises Limited,nse_eq,
+AURIONPRO.NS,Aurionpro Solutions Limited,nse_eq,
+AURUM.NS,Aurum PropTech Limited,nse_eq,
+AURUS.NS,AURUS GEM CORPORATION LIMITED,nse_eq,
+AUSOMENT.NS,Ausom Enterprise Limited,nse_eq,
+AUSTENG.NS,Austin Engineering Company  Limited,nse_eq,
+AUTOAXLES.NS,Automotive Axles Limited,nse_eq,
+AUTOIND.NS,Autoline Industries Limited,nse_eq,
+AVADHSUGAR.NS,Avadh Sugar & Energy Limited,nse_eq,
+AVALON.NS,Avalon Technologies Limited,nse_eq,
+AVANCE.NS,Avance Technologies Limited,nse_eq,
+AVANTEL.NS,Avantel Limited,nse_eq,
+AVG.NS,AVG Logistics Limited,nse_eq,
+AVL.NS,Aditya Vision Limited,nse_eq,
+AVONMORE.NS,Avonmore Capital & Management Services Limited,nse_eq,
+AVROIND.NS,AVRO INDIA LIMITED,nse_eq,
+AVTNPL.NS,AVT Natural Products Limited,nse_eq,
+AWFIS.NS,Awfis Space Solutions Limited,nse_eq,
+AWHCL.NS,Antony Waste Handling Cell Limited,nse_eq,
+AXISCADES.NS,AXISCADES Technologies Limited,nse_eq,
+AXITA.NS,Axita Cotton Limited,nse_eq,
+AXTEL.NS,Axtel Industries Limited,nse_eq,
+AYE.NS,Aye Finance Limited,nse_eq,
+AYMSYNTEX.NS,AYM Syntex Limited,nse_eq,
+AZADIND.NS,Azad India Mobility Limited,nse_eq,
+BAGFILMS.NS,B.A.G Films and Media Limited,nse_eq,
+BAHETI.NS,Baheti Recycling Industries Limited,nse_eq,
+BAIDFIN.NS,Baid Finserv Limited,nse_eq,
+BAJAJCON.NS,Bajaj Consumer Care Limited,nse_eq,
+BAJAJELEC.NS,Bajaj Electricals Limited,nse_eq,
+BAJAJHCARE.NS,Bajaj Healthcare Limited,nse_eq,
+BAJAJHIND.NS,Bajaj Hindusthan Sugar Limited,nse_eq,
+BAJAJINDEF.NS,Indef Manufacturing Limited,nse_eq,
+BAJAJST.NS,Bajaj Steel Industries Limited,nse_eq,
+BAJEL.NS,Bajel Projects Limited,nse_eq,
+BALAJEE.NS,Shree Tirupati Balajee Agro Trading Company Limited,nse_eq,
+BALAJITELE.NS,Balaji Telefilms Limited,nse_eq,
+BALAMINES.NS,Balaji Amines Limited,nse_eq,
+BALMLAWRIE.NS,Balmer Lawrie & Company Limited,nse_eq,
+BALUFORGE.NS,Balu Forge Industries Limited,nse_eq,
+BANARBEADS.NS,Banaras Beads Limited,nse_eq,
+BANARISUG.NS,Bannari Amman Sugars Limited,nse_eq,
+BANCOINDIA.NS,Banco Products (I) Limited,nse_eq,
+BANG.NS,Bang Overseas Limited,nse_eq,
+BANSALWIRE.NS,Bansal Wire Industries Limited,nse_eq,
+BANSWRAS.NS,Banswara Syntex Limited,nse_eq,
+BASF.NS,BASF India Limited,nse_eq,
+BASML.NS,Bannari Amman Spinning Mills Limited,nse_eq,
+BATLIBOI.NS,Batliboi Limited,nse_eq,
+BAYERCROP.NS,Bayer Cropscience Limited,nse_eq,
+BBL.NS,Bharat Bijlee Limited,nse_eq,
+BBTC.NS,The Bombay Burmah Trading Corporation Limited,nse_eq,
+BBTCL.NS,B&B Triplewall Containers Limited,nse_eq,
+BCG.NS,Brightcom Group Limited,nse_eq,
+BCLIND.NS,Bcl Industries Limited,nse_eq,
+BCONCEPTS.NS,Brand Concepts Limited,nse_eq,
+BCPL.NS,BCPL Railway Infrastructure Limited,nse_eq,
+BCSSL.NS,Bombay Coated and Special Steels Limited,nse_eq,
+BEARDSELL.NS,Beardsell Limited,nse_eq,
+BECTORFOOD.NS,Mrs. Bectors Food Specialities Limited,nse_eq,
+BEDMUTHA.NS,Bedmutha Industries Limited,nse_eq,
+BEEKAY.NS,Beekay Steel Industries Limited,nse_eq,
+BELDING.NS,Belding India Limited,nse_eq,
+BELLACASA.NS,Bella Casa Fashion & Retail Limited,nse_eq,
+BENARAS.NS,Benares Hotels Limited,nse_eq,
+BENGALASM.NS,Bengal & Assam Company Limited,nse_eq,
+BEPL.NS,Bhansali Engineering Polymers Limited,nse_eq,
+BESTAGRO.NS,Best Agrolife Limited,nse_eq,
+BETA.NS,Beta Drugs Limited,nse_eq,
+BFINVEST.NS,BF Investment Limited,nse_eq,
+BFUTILITIE.NS,BF Utilities Limited,nse_eq,
+BHAGCHEM.NS,Bhagiradha Chemicals & Industries Limited,nse_eq,
+BHAGERIA.NS,Bhageria Industries Limited,nse_eq,
+BHANDARI.NS,Bhandari Hosiery Exports Limited,nse_eq,
+BHARATGEAR.NS,Bharat Gears Limited,nse_eq,
+BHARATRAS.NS,Bharat Rasayan Limited,nse_eq,
+BHARATSE.NS,Bharat Seats Limited,nse_eq,
+BHARATWIRE.NS,Bharat Wire Ropes Limited,nse_eq,
+BI.NS,Bilcare Limited,nse_eq,
+BIGBLOC.NS,Bigbloc Construction Limited,nse_eq,
+BIKAJI.NS,Bikaji Foods International Limited,nse_eq,
+BIL.NS,Bhartiya International Limited,nse_eq,
+BIMETAL.NS,Bimetal Bearings Limited,nse_eq,
+BIOFILCHEM.NS,Biofil Chemicals & Pharmaceuticals Limited,nse_eq,
+BIRLACABLE.NS,Birla Cable Limited,nse_eq,
+BIRLACORPN.NS,Birla Corporation Limited,nse_eq,
+BIRLAMONEY.NS,Aditya Birla Money Limited,nse_eq,
+BIRLANU.NS,BirlaNu Limited,nse_eq,
+BLACKBUCK.NS,BLACKBUCK LIMITED,nse_eq,
+BLACKROSE.NS,Black Rose Inds. Limited,nse_eq,
+BLAL.NS,BEML Land Assets Limited,nse_eq,
+BLBLIMITED.NS,BLB Limited,nse_eq,
+BLEL.NS,Behari Lal Engineering Limited,nse_eq,
+BLIL.NS,Balmer Lawrie Investments Limited,nse_eq,
+BLKASHYAP.NS,B. L. Kashyap and Sons Limited,nse_eq,
+BLSE.NS,BLS E-Services Limited,nse_eq,
+BLSPOLY.NS,BLS Polymers Limited,nse_eq,
+BLUECLOUDS.NS,Blue Cloud Softech Solutions Limited,nse_eq,
+BLUECOAST.NS,Blue Coast Hotels Limited,nse_eq,
+BLUEDART.NS,Blue Dart Express Limited,nse_eq,
+BLUEJET.NS,Blue Jet Healthcare Limited,nse_eq,
+BLUESTONE.NS,BlueStone Jewellery and Lifestyle Limited,nse_eq,
+BLUSPRING.NS,Bluspring Enterprises Limited,nse_eq,
+BMWVENTLTD.NS,BMW Ventures Limited,nse_eq,
+BNAGROCHEM.NS,BN Agrochem Limited,nse_eq,
+BNALTD.NS,B & A Limited,nse_eq,
+BOHRAIND.NS,Bohra Industries Limited,nse_eq,
+BOMDYEING.NS,Bombay Dyeing & Mfg Company Limited,nse_eq,
+BONDADA.NS,Bondada Engineering Limited,nse_eq,
+BONFIG.NS,Bonfiglioli Transmissions Limited,nse_eq,
+BONLON.NS,Bonlon Industries Limited,nse_eq,
+BORANA.NS,Borana Weaves Limited,nse_eq,
+BOROLTD.NS,Borosil Limited,nse_eq,
+BORORENEW.NS,BOROSIL RENEWABLES LIMITED,nse_eq,
+BOROSCI.NS,Borosil Scientific Limited,nse_eq,
+BOSCH-HCIL.NS,BOSCH HOME COMFORT INDIA LIMITED,nse_eq,
+BPL.NS,BPL Limited,nse_eq,
+BPLPHARMA.NS,Bharat Parenterals Limited,nse_eq,
+BRAHMINFRA.NS,Brahmaputra Infrastructure Limited,nse_eq,
+BRIGHOTEL.NS,Brigade Hotel Ventures Limited,nse_eq,
+BRIGHTBR.NS,Bright Brothers Limited,nse_eq,
+BRIGHTOUTD.NS,Bright Outdoor Media Limited,nse_eq,
+BRNL.NS,Bharat Road Network Limited,nse_eq,
+BROOKS.NS,Brooks Laboratories Limited,nse_eq,
+BSHSL.NS,Bombay Super Hybrid Seeds Limited,nse_eq,
+BSL.NS,BSL Limited,nse_eq,
+BTML.NS,Bodhi Tree Multimedia Limited,nse_eq,
+BTTL.NS,Bhilwara Technical Textiles Limited,nse_eq,
+BUILDPRO.NS,Shankara Buildpro Limited,nse_eq,
+BUTTERFLY.NS,Butterfly Gandhimathi Appliances Limited,nse_eq,
+BVCL.NS,Barak Valley Cements Limited,nse_eq,
+BYKE.NS,The Byke Hospitality Ltd,nse_eq,
+CAMLINFINE.NS,Camlin Fine Sciences Limited,nse_eq,
+CAMPUS.NS,Campus Activewear Limited,nse_eq,
+CANTABIL.NS,Cantabil Retail India Limited,nse_eq,
+CAPACITE.NS,Capacit'e Infraprojects Limited,nse_eq,
+CAPILLARY.NS,Capillary Technologies India Limited,nse_eq,
+CAPITALSFB.NS,Capital Small Finance Bank Limited,nse_eq,
+CARERATING.NS,CARE Ratings Limited,nse_eq,
+CARRARO.NS,Carraro India Limited,nse_eq,
+CARYSIL.NS,CARYSIL LIMITED,nse_eq,
+CCAVENUE.NS,AvenuesAI Limited,nse_eq,
+CCCL.NS,Consolidated Construction Consortium Limited,nse_eq,
+CCHHL.NS,Country Club Hospitality & Holidays Limited,nse_eq,
+CEIGALL.NS,Ceigall India Limited,nse_eq,
+CEINSYS.NS,Ceinsys Tech Limited,nse_eq,
+CELEBRITY.NS,Celebrity Fashions Limited,nse_eq,
+CELLO.NS,Cello World Limited,nse_eq,
+CENTENKA.NS,Century Enka Limited,nse_eq,
+CENTEXT.NS,Century Extrusions Limited,nse_eq,
+CENTRUM.NS,Centrum Capital Limited,nse_eq,
+CENTUM.NS,Centum Electronics Limited,nse_eq,
+CENTURYPLY.NS,Century Plyboards (India) Limited,nse_eq,
+CERA.NS,Cera Sanitaryware Limited,nse_eq,
+CEWATER.NS,Concord Enviro Systems Limited,nse_eq,
+CGVAK.NS,CG Vak Software & Exports Limited,nse_eq,
+CHALET.NS,Chalet Hotels Limited,nse_eq,
+CHEMBOND.NS,Chembond Material Technologies Limited,nse_eq,
+CHEMBONDCH.NS,Chembond Chemicals Limited,nse_eq,
+CHEMCON.NS,Chemcon Speciality Chemicals Limited,nse_eq,
+CHEMCRUX.NS,Chemcrux Enterprises Limited,nse_eq,
+CHEMFAB.NS,Chemfab Alkalis Limited,nse_eq,
+CHEMPLASTS.NS,Chemplast Sanmar Limited,nse_eq,
+CHEVIOT.NS,Cheviot Company Limited,nse_eq,
+CIFL.NS,Capital India Finance Limited,nse_eq,
+CINELINE.NS,Cineline India Limited,nse_eq,
+CINEVISTA.NS,Cinevista Limited,nse_eq,
+CLEDUCATE.NS,CL Educate Limited,nse_eq,
+CLSEL.NS,Chaman Lal Setia Exports Limited,nse_eq,
+CMLL.NS,Caliber Mining and Logistics Limited,nse_eq,
+CMRGREEN.NS,CMR Green Technologies Limited,nse_eq,
+CMSINFO.NS,CMS Info Systems Limited,nse_eq,
+CNL.NS,Creative Newtech Limited,nse_eq,
+COASTCORP.NS,Coastal Corporation Limited,nse_eq,
+COCKERILL.NS,John Cockerill India Limited,nse_eq,
+COFFEEDAY.NS,Coffee Day Enterprises Limited,nse_eq,
+COMPEAU.NS,Competent Automobiles Company Limited,nse_eq,
+COMPUSOFT.NS,Compucom Software Limited,nse_eq,
+COMSYN.NS,Commercial Syn Bags Limited,nse_eq,
+CONFIPET.NS,Confidence Petroleum India Limited,nse_eq,
+CONSOFINVT.NS,Consolidated Finvest & Holdings Limited,nse_eq,
+CONTROLPR.NS,Control Print Limited,nse_eq,
+CORALFINAC.NS,Coral India Finance & Housing Limited,nse_eq,
+CORDELIA.NS,Waterways Leisure Tourism Limited,nse_eq,
+CORONA.NS,CORONA Remedies Limited,nse_eq,
+COSMOFIRST.NS,COSMO FIRST LIMITED,nse_eq,
+COUNCODOS.NS,Country Condo's Limited,nse_eq,
+CPEDU.NS,Career Point Edutech Limited,nse_eq,
+CPL.NS,Captain Polyplast Limited,nse_eq,
+CRAMC.NS,Canara Robeco Asset Management Company Limited,nse_eq,
+CRAVATEX.NS,Cravatex Limited,nse_eq,
+CREATIVEYE.NS,Creative Eye Limited,nse_eq,
+CREST.NS,Crest Ventures Limited,nse_eq,
+CRESTO.NS,CRESTO TECHNO LIMITED,nse_eq,
+CRIZAC.NS,Crizac Limited,nse_eq,
+CROWN.NS,Crown Lifters Limited,nse_eq,
+CRYSTALCP.NS,Crystal Crop Protection Limited,nse_eq,
+CSBBANK.NS,CSB Bank Limited,nse_eq,
+CSLFINANCE.NS,CSL Finance Limited,nse_eq,
+CSM.NS,CSM Technologies Limited,nse_eq,
+CTE.NS,Cambridge Technology Enterprises Limited,nse_eq,
+CURAA.NS,Cura Technologies Limited,nse_eq,
+CYBERTECH.NS,Cybertech Systems And Software Limited,nse_eq,
+CYIENTDLM.NS,Cyient DLM Limited,nse_eq,
+DALMIASUG.NS,Dalmia Bharat Sugar and Industries Limited,nse_eq,
+DAMCAPITAL.NS,Dam Capital Advisors Limited,nse_eq,
+DAMODARIND.NS,Damodar Industries Limited,nse_eq,
+DANGEE.NS,Dangee Dums Limited,nse_eq,
+DATAMATICS.NS,Datamatics Global Services Limited,nse_eq,
+DAVANGERE.NS,Davangere Sugar Company Limited,nse_eq,
+DBCORP.NS,D.B.Corp Limited,nse_eq,
+DBEIL.NS,Deepak Builders & Engineers India Limited,nse_eq,
+DBL.NS,Dilip Buildcon Limited,nse_eq,
+DBOL.NS,Dhampur Bio Organics Limited,nse_eq,
+DBREALTY.NS,Valor Estate Limited,nse_eq,
+DBSTOCKBRO.NS,DB (International) Stock Brokers Limited,nse_eq,
+DCAL.NS,Dishman Carbogen Amcis Limited,nse_eq,
+DCBBANK.NS,DCB Bank Limited,nse_eq,
+DCM.NS,DCM  Limited,nse_eq,
+DCMFINSERV.NS,DCM Financial Services Limited,nse_eq,
+DCMSHRIRAM.NS,DCM Shriram Limited,nse_eq,
+DCMSIL.NS,DCM Shriram International Limited,nse_eq,
+DCW.NS,DCW Limited,nse_eq,
+DCXINDIA.NS,DCX Systems Limited,nse_eq,
+DDEVPLSTIK.NS,Ddev Plastiks Industries Limited,nse_eq,
+DECCANCE.NS,Deccan Cements Limited,nse_eq,
+DECNGOLD.NS,Deccan Gold Mines Limited,nse_eq,
+DEEDEV.NS,DEE Development Engineers Limited,nse_eq,
+DEEPA.NS,Deepa Jewellers Limited,nse_eq,
+DEEPINDS.NS,Deep Industries Limited,nse_eq,
+DELPHIFX.NS,DELPHI WORLD MONEY LIMITED,nse_eq,
+DELTACORP.NS,Delta Corp Limited,nse_eq,
+DELTAMAGNT.NS,Delta Manufacturing Limited,nse_eq,
+DEN.NS,Den Networks Limited,nse_eq,
+DENORA.NS,De Nora India Limited,nse_eq,
+DENTA.NS,Denta Water and Infra Solutions Limited,nse_eq,
+DEVIT.NS,Dev Information Technology Limited,nse_eq,
+DEVX.NS,Dev Accelerator Limited,nse_eq,
+DGCONTENT.NS,Digicontent Limited,nse_eq,
+DHABRIYA.NS,Dhabriya Polywood Limited,nse_eq,
+DHAMPURSUG.NS,Dhampur Sugar Mills Limited,nse_eq,
+DHANBANK.NS,Dhanlaxmi Bank Limited,nse_eq,
+DHANUKA.NS,Dhanuka Agritech Limited,nse_eq,
+DHARMAJ.NS,Dharmaj Crop Guard Limited,nse_eq,
+DHATRE.NS,Dhatre Udyog Limited,nse_eq,
+DHOOTTRANS.NS,Dhoot Transmission Limited,nse_eq,
+DHRUV.NS,Dhruv Consultancy Services Limited,nse_eq,
+DHUNINV.NS,Dhunseri Investments Limited,nse_eq,
+DIACABS.NS,Diamond Power Infrastructure Limited,nse_eq,
+DIAMINESQ.NS,Diamines & Chemicals Limited,nse_eq,
+DIAMONDYD.NS,Prataap Snacks Limited,nse_eq,
+DICIND.NS,DIC India Limited,nse_eq,
+DIFFNKG.NS,Diffusion Engineers Limited,nse_eq,
+DIGIDRIVE.NS,Digidrive Distributors Limited,nse_eq,
+DIGISPICE.NS,DiGiSPICE Technologies Limited,nse_eq,
+DIGITIDE.NS,Digitide Solutions Limited,nse_eq,
+DISAQ.NS,Disa India Limited,nse_eq,
+DISHTV.NS,Dish TV India Limited,nse_eq,
+DIVGIITTS.NS,Divgi Torqtransfer Systems Limited,nse_eq,
+DJML.NS,DJ Mediaprint & Logistics Limited,nse_eq,
+DLINKINDIA.NS,D-Link (India) Limited,nse_eq,
+DMCC.NS,DMCC SPECIALITY CHEMICALS LIMITED,nse_eq,
+DNAMEDIA.NS,Diligent Media Corporation Limited,nse_eq,
+DODLA.NS,Dodla Dairy Limited,nse_eq,
+DOLATALGO.NS,Dolat Algotech Limited,nse_eq,
+DOLLAR.NS,Dollar Industries Limited,nse_eq,
+DOLLEX.NS,Dollex Agrotech Limited,nse_eq,
+DOLPHIN.NS,Dolphin Offshore Enterprises (India) Limited,nse_eq,
+DONEAR.NS,Donear Industries Limited,nse_eq,
+DPWIRES.NS,D P Wires Limited,nse_eq,
+DRCSYSTEMS.NS,DRC Systems India Limited,nse_eq,
+DREAMFOLKS.NS,Dreamfolks Services Limited,nse_eq,
+DREDGECORP.NS,Dredging Corporation of India Limited,nse_eq,
+DSFCL.NS,DCM Shriram Fine Chemicals Limited,nse_eq,
+DSSL.NS,Dynacons Systems & Solutions Limited,nse_eq,
+DTIL.NS,Dhunseri Tea & Industries Limited,nse_eq,
+DUCON.NS,Ducon Infratechnologies Limited,nse_eq,
+DVL.NS,Dhunseri Ventures Limited,nse_eq,
+DWARKESH.NS,Dwarikesh Sugar Industries Limited,nse_eq,
+DYCL.NS,Dynamic Cables Limited,nse_eq,
+DYNAMATECH.NS,Dynamatic Technologies Limited,nse_eq,
+DYNPRO.NS,Dynemic Products Limited,nse_eq,
+E2E.NS,E2E Networks Limited,nse_eq,
+EASEMYTRIP.NS,Easy Trip Planners Limited,nse_eq,
+EASTWEST.NS,East West Freight Carriers Limited,nse_eq,
+EBGNG.NS,GNG Electronics Limited,nse_eq,
+EBIX.NS,EBIX Limited,nse_eq,
+ECORECO.NS,Eco Recycling Limited,nse_eq,
+ECOSMOBLTY.NS,Ecos (India) Mobility & Hospitality Limited,nse_eq,
+EDELALTS.NS,EAAA India Alternatives Limited,nse_eq,
+EDELWEISS.NS,Edelweiss Financial Services Limited,nse_eq,
+EFCIL.NS,EFC (I) Limited,nse_eq,
+EIEL.NS,Enviro Infra Engineers Limited,nse_eq,
+EIFFL.NS,Euro India Fresh Foods Limited,nse_eq,
+EIHAHOTELS.NS,EIH Associated Hotels Limited,nse_eq,
+EIMCOELECO.NS,Eimco Elecon (India) Limited,nse_eq,
+EKC.NS,Everest Kanto Cylinder Limited,nse_eq,
+EKI.NS,EKI Energy Services Limited,nse_eq,
+ELANTAS.NS,Elantas Beck India Limited,nse_eq,
+ELDEHSG.NS,Eldeco Housing And Industries Limited,nse_eq,
+ELECTCAST.NS,Electrosteel Castings Limited,nse_eq,
+ELECTHERM.NS,Electrotherm (India) Limited,nse_eq,
+ELEVATE.NS,Elevate Campuses Limited,nse_eq,
+ELGIRUBCO.NS,Elgi Rubber Company Limited,nse_eq,
+ELIN.NS,Elin Electronics Limited,nse_eq,
+ELITECON.NS,Elitecon International Limited,nse_eq,
+ELLEN.NS,Ellenbarrie Industrial Gases Limited,nse_eq,
+EMAMIPAP.NS,Emami Paper Mills Limited,nse_eq,
+EMAMIREAL.NS,Emami Realty Limited,nse_eq,
+EMBDL.NS,Embassy Developments Limited,nse_eq,
+EMIL.NS,Electronics Mart India Limited,nse_eq,
+EMKAY.NS,Emkay Global Financial Services Limited,nse_eq,
+EMMBI.NS,Emmbi Industries Limited,nse_eq,
+EMPIND.NS,Empire Industries Limited,nse_eq,
+EMPOWER.NS,Empower India Limited,nse_eq,
+EMSLIMITED.NS,EMS Limited,nse_eq,
+EMUDHRA.NS,eMudhra Limited,nse_eq,
+ENERGYDEV.NS,Energy Development Company Limited,nse_eq,
+ENIL.NS,Entertainment Network (India) Limited,nse_eq,
+ENKEIWHEL.NS,Enkei Wheels (India) Limited,nse_eq,
+ENNATURE.NS,Ennature Bio Pharma Limited,nse_eq,
+ENTERO.NS,Entero Healthcare Solutions Limited,nse_eq,
+EPACK.NS,EPACK Durable Limited,nse_eq,
+EPACKPEB.NS,EPack Prefab Technologies Limited,nse_eq,
+EPIGRAL.NS,Epigral Limited,nse_eq,
+EPL.NS,EPL Limited,nse_eq,
+EQUITASBNK.NS,Equitas Small Finance Bank Limited,nse_eq,
+ERIS.NS,Eris Lifesciences Limited,nse_eq,
+ESABINDIA.NS,Esab India Limited,nse_eq,
+ESAFSFB.NS,ESAF Small Finance Bank Limited,nse_eq,
+ESDS.NS,ESDS Software Solution Limited,nse_eq,
+ESFL.NS,Essen Speciality Films Limited,nse_eq,
+ESSARSHPNG.NS,Essar Shipping Limited,nse_eq,
+ESSENTIA.NS,Integra Essentia Limited,nse_eq,
+ESTER.NS,Ester Industries Limited,nse_eq,
+ETHOSLTD.NS,Ethos Limited,nse_eq,
+EUREKAFORB.NS,Eureka Forbes Limited,nse_eq,
+EUROBOND.NS,Euro Panel Products Limited,nse_eq,
+EUROPRATIK.NS,Euro Pratik Sales Limited,nse_eq,
+EVEREADY.NS,Eveready Industries India Limited,nse_eq,
+EVERESTIND.NS,Everest Industries Limited,nse_eq,
+EVONILE.NS,Evonile Pharma Limited,nse_eq,
+EXCELINDUS.NS,Excel Industries Limited,nse_eq,
+EXCELSOFT.NS,Excelsoft Technologies Limited,nse_eq,
+EXICOM.NS,Exicom Tele-Systems Limited,nse_eq,
+EXPLEOSOL.NS,Expleo Solutions Limited,nse_eq,
+EXXARO.NS,Exxaro Tiles Limited,nse_eq,
+FABTECH.NS,Fabtech Technologies Limited,nse_eq,
+FAIRCHEMOR.NS,Fairchem Organics Limited,nse_eq,
+FAZE3Q.NS,Faze Three Limited,nse_eq,
+FCL.NS,Fineotex Chemical Limited,nse_eq,
+FCSSOFT.NS,FCS Software Solutions Limited,nse_eq,
+FDC.NS,FDC Limited,nse_eq,
+FEDDERSHOL.NS,Fedders Holding Limited,nse_eq,
+FEDFINA.NS,Fedbank Financial Services Limited,nse_eq,
+FERMENTA.NS,Fermenta Biotech Limited,nse_eq,
+FIBERWEB.NS,Fiberweb (India) Limited,nse_eq,
+FIEMIND.NS,Fiem Industries Limited,nse_eq,
+FILATEX.NS,Filatex India Limited,nse_eq,
+FILATFASH.NS,Filatex Fashions Limited,nse_eq,
+FINEORG.NS,Fine Organic Industries Limited,nse_eq,
+FINKURVE.NS,Finkurve Financial Services Limited,nse_eq,
+FINOPB.NS,Fino Payments Bank Limited,nse_eq,
+FINPIPE.NS,Finolex Industries Limited,nse_eq,
+FISCHER.NS,Fischer Medical Ventures Limited,nse_eq,
+FLAIR.NS,Flair Writing Industries Limited,nse_eq,
+FMGOETZE.NS,Federal-Mogul Goetze (India) Limited.,nse_eq,
+FMNL.NS,Future Market Networks Limited,nse_eq,
+FOCUS.NS,Focus Lighting and Fixtures Limited,nse_eq,
+FOODLINK.NS,Foodlink F&B Holdings (India) Limited,nse_eq,
+FOODSIN.NS,Foods & Inns Limited,nse_eq,
+FOSECOIND.NS,Foseco India Limited,nse_eq,
+FREDUN.NS,Fredun Pharmaceuticals Limited,nse_eq,
+FRONTSP.NS,Frontier Springs Limited,nse_eq,
+FUSION.NS,Fusion Finance Limited,nse_eq,
+FUSIONCX.NS,Fusion CX Limited,nse_eq,
+GAEL.NS,Gujarat Ambuja Exports Limited,nse_eq,
+GAJA.NS,Gaja Alternative Asset Management Limited,nse_eq,
+GALAPREC.NS,Gala Precision Engineering Limited,nse_eq,
+GALAXYSURF.NS,Galaxy Surfactants Limited,nse_eq,
+GANDHAR.NS,Gandhar Oil Refinery (India) Limited,nse_eq,
+GANDHITUBE.NS,Gandhi Special Tubes Limited,nse_eq,
+GANECOS.NS,Ganesha Ecosphere Limited,nse_eq,
+GANESHBE.NS,Ganesh Benzoplast Limited,nse_eq,
+GANESHCP.NS,Ganesh Consumer Products Limited,nse_eq,
+GANESHHOU.NS,GANESH HOUSING LIMITED,nse_eq,
+GANGAFORGE.NS,Ganga Forging Limited,nse_eq,
+GANGESSECU.NS,Ganges Securities Limited,nse_eq,
+GARFIBRES.NS,Garware Technical Fibres Limited,nse_eq,
+GARUDA.NS,Garuda Construction and Engineering Limited,nse_eq,
+GATECH.NS,GACM Technologies Limited,nse_eq,
+GATECHDVR.NS,GACM Technologies Limited,nse_eq,
+GATEWAY.NS,Gateway Distriparks Limited,nse_eq,
+GAUDIUMIVF.NS,Gaudium IVF and Women Health Limited,nse_eq,
+GAYAHWS.NS,Gayatri Highways Limited,nse_eq,
+GAYAPROJ.NS,Gayatri Projects Limited,nse_eq,
+GCSL.NS,Gretex Corporate Services Limited,nse_eq,
+GEECEE.NS,GeeCee Ventures Limited,nse_eq,
+GEEKAYWIRE.NS,Geekay Wires Limited,nse_eq,
+GEMAROMA.NS,Gem Aromatics Limited,nse_eq,
+GENCON.NS,Generic Engineering Construction and Projects Limited,nse_eq,
+GENESYS.NS,Genesys International Corporation Limited,nse_eq,
+GENUSPAPER.NS,Genus Paper & Boards Limited,nse_eq,
+GENUSPOWER.NS,Genus Power Infrastructures Limited,nse_eq,
+GEOJITFSL.NS,Geojit Financial Services Limited,nse_eq,
+GERMAN.NS,German Green Steel and Power Limited,nse_eq,
+GFLLIMITED.NS,GFL Limited,nse_eq,
+GHCL.NS,GHCL Limited,nse_eq,
+GHCLTEXTIL.NS,GHCL Textiles Limited,nse_eq,
+GICHSGFIN.NS,GIC Housing Finance Limited,nse_eq,
+GILLANDERS.NS,Gillanders Arbuthnot & Company Limited,nse_eq,
+GINNIFILA.NS,Ginni Filaments Limited,nse_eq,
+GIPCL.NS,Gujarat Industries Power Company Limited,nse_eq,
+GKB.NS,GKB Ophthalmics Limited,nse_eq,
+GKENERGY.NS,GK Energy Limited,nse_eq,
+GKSL.NS,Gujarat Kidney And Super Speciality Limited,nse_eq,
+GKWLIMITED.NS,GKW Limited,nse_eq,
+GLASSWALL.NS,Glass Wall Systems (India) Limited,nse_eq,
+GLFL.NS,Gujarat Lease Financing Limited,nse_eq,
+GLOBALE.NS,Globale Tessile Limited,nse_eq,
+GLOBALVECT.NS,Global Vectra Helicorp Limited,nse_eq,
+GLOBE.NS,GLOBE ENTERPRISES (INDIA) LIMITED,nse_eq,
+GLOBECIVIL.NS,Globe Civil Projects Limited,nse_eq,
+GLOBUSSPR.NS,Globus Spirits Limited,nse_eq,
+GLOSTERLTD.NS,Gloster Limited,nse_eq,
+GLOTTIS.NS,Glottis Limited,nse_eq,
+GMBREW.NS,GM Breweries Limited,nse_eq,
+GMMPFAUDLR.NS,GMM Pfaudler Limited,nse_eq,
+GMRP&UI.NS,GMR Power and Urban Infra Limited,nse_eq,
+GNA.NS,GNA Axles Limited,nse_eq,
+GNFC.NS,Gujarat Narmada Valley Fertilizers and Chemicals Limited,nse_eq,
+GNRL.NS,Gujarat Natural Resources Limited,nse_eq,
+GOACARBON.NS,Goa Carbon Limited,nse_eq,
+GOCLCORP.NS,GOCL Corporation Limited,nse_eq,
+GOCOLORS.NS,Go Fashion (India) Limited,nse_eq,
+GODAVARIB.NS,Godavari Biorefineries Limited,nse_eq,
+GODIGIT.NS,Go Digit General Insurance Limited,nse_eq,
+GODREJAGRO.NS,Godrej Agrovet Limited,nse_eq,
+GOKEX.NS,Gokaldas Exports Limited,nse_eq,
+GOKUL.NS,Gokul Refoils and Solvent Limited,nse_eq,
+GOKULAGRO.NS,Gokul Agro Resources Limited,nse_eq,
+GOLDIAM.NS,Goldiam International Limited,nse_eq,
+GOLDTECH.NS,AION-TECH SOLUTIONS LIMITED,nse_eq,
+GOODLUCK.NS,Goodluck India Limited,nse_eq,
+GOODYEAR.NS,Goodyear India Limited,nse_eq,
+GOPAL.NS,Gopal Snacks Limited,nse_eq,
+GOYALALUM.NS,Goyal Aluminiums Limited,nse_eq,
+GPPL.NS,Gujarat Pipavav Port Limited,nse_eq,
+GPTHEALTH.NS,GPT Healthcare Limited,nse_eq,
+GPTINFRA.NS,GPT Infraprojects Limited,nse_eq,
+GRANDOAK.NS,Grand Oak Canyons Distillery Limited,nse_eq,
+GRAUWEIL.NS,Grauer & Weil India Limited,nse_eq,
+GREAVESCOT.NS,Greaves Cotton Limited,nse_eq,
+GREENLAM.NS,Greenlam Industries Limited,nse_eq,
+GREENPANEL.NS,Greenpanel Industries Limited,nse_eq,
+GREENPLY.NS,Greenply Industries Limited,nse_eq,
+GREENPOWER.NS,Orient Green Power Company Limited,nse_eq,
+GRINDWELL.NS,Grindwell Norton Limited,nse_eq,
+GRINFRA.NS,G R Infraprojects Limited,nse_eq,
+GRMOVER.NS,GRM Overseas Limited,nse_eq,
+GROBTEA.NS,The Grob Tea Company Limited,nse_eq,
+GRPLTD.NS,GRP Limited,nse_eq,
+GRWRHITECH.NS,Garware Hi-Tech Films Limited,nse_eq,
+GSFC.NS,Gujarat State Fertilizers & Chemicals Limited,nse_eq,
+GSPCROP.NS,GSP Crop Science Limited,nse_eq,
+GSPLTRANS.NS,GSPL Transmission Limited,nse_eq,
+GSS.NS,GSS Infotech Limited,nse_eq,
+GTL.NS,GTL Limited,nse_eq,
+GTLINFRA.NS,GTL Infrastructure Limited,nse_eq,
+GTPL.NS,GTPL Hathway Limited,nse_eq,
+GUFICBIO.NS,Gufic Biosciences Limited,nse_eq,
+GUJALKALI.NS,Gujarat Alkalies and Chemicals Limited,nse_eq,
+GUJAPOLLO.NS,Gujarat Apollo Industries Limited,nse_eq,
+GUJENERGY.NS,GUJARAT ENERGY LIMITED,nse_eq,
+GUJTHEM.NS,Gujarat Themis Biosyn Limited,nse_eq,
+GULFOILLUB.NS,Gulf Oil Lubricants India Limited,nse_eq,
+GULPOLY.NS,Gulshan Polyols Limited,nse_eq,
+GVPIL.NS,GE Power India Limited,nse_eq,
+GVPTECH.NS,GVP Infotech Limited,nse_eq,
+GYFTR.NS,Gyftr Limited,nse_eq,
+HALDER.NS,Halder Venture Limited,nse_eq,
+HALDYNGL.NS,Haldyn Glass Limited,nse_eq,
+HALEOSLABS.NS,HALEOS LABS LIMITED,nse_eq,
+HAPPSTMNDS.NS,Happiest Minds Technologies Limited,nse_eq,
+HAPPYFORGE.NS,Happy Forgings Limited,nse_eq,
+HARIOMPIPE.NS,Hariom Pipe Industries Limited,nse_eq,
+HARRMALAYA.NS,Harrisons  Malayalam Limited,nse_eq,
+HARSHA.NS,Harsha Engineers International Limited,nse_eq,
+HATHWAY.NS,Hathway Cable & Datacom Limited,nse_eq,
+HATSUN.NS,Hatsun Agro Product Limited,nse_eq,
+HAVISHA.NS,Sri Havisha Hospitality and Infrastructure Limited,nse_eq,
+HAWKINCOOK.NS,Hawkins Cookers Limited,nse_eq,
+HAZOOR.NS,Hazoor Multi Projects Limited,nse_eq,
+HBESD.NS,HB Estate Developers Limited,nse_eq,
+HBPOR.NS,HB Portfolio Limited,nse_eq,
+HBSL.NS,HB Stockholdings Limited,nse_eq,
+HCC.NS,Hindustan Construction Company Limited,nse_eq,
+HCG.NS,Healthcare Global Enterprises Limited,nse_eq,
+HCL-INSYS.NS,HCL Infosystems Limited,nse_eq,
+HDFIRE.NS,HD Fire Protect Limited,nse_eq,
+HEADSUP.NS,Heads UP Ventures Limited,nse_eq,
+HEALTHX.NS,Health X Platform Limited,nse_eq,
+HECPROJECT.NS,HEC Infra Projects Limited,nse_eq,
+HEIDELBERG.NS,HeidelbergCement India Limited,nse_eq,
+HEMIPROP.NS,Hemisphere Properties India Limited,nse_eq,
+HERANBA.NS,Heranba Industries Limited,nse_eq,
+HERITGFOOD.NS,Heritage Foods Limited,nse_eq,
+HEROMOTORS.NS,Hero Motors Limited,nse_eq,
+HESTERBIO.NS,Hester Biosciences Limited,nse_eq,
+HEXAGON.NS,Hexagon Nutrition Limited,nse_eq,
+HEXATRADEX.NS,Hexa Tradex Limited,nse_eq,
+HGINFRA.NS,H.G. Infra Engineering Limited,nse_eq,
+HGM.NS,HandsOn Global Management (HGM) Limited,nse_eq,
+HGS.NS,Hinduja Global Solutions Limited,nse_eq,
+HIKAL.NS,Hikal Limited,nse_eq,
+HILTON.NS,Hilton Metal Forging Limited,nse_eq,
+HIMATSEIDE.NS,Himatsingka Seide Limited,nse_eq,
+HINDADH.NS,Hindustan Adhesives Limited,nse_eq,
+HINDALUMI.NS,Hind Aluminium Industries Limited,nse_eq,
+HINDCOMPOS.NS,Hindustan Composites Limited,nse_eq,
+HINDOILEXP.NS,Hindustan Oil Exploration Company Limited,nse_eq,
+HINDWAREAP.NS,Hindware Home Innovation Limited,nse_eq,
+HIRECT.NS,Hirect Limited,nse_eq,
+HISARMETAL.NS,Hisar Metal Industries Limited,nse_eq,
+HITECH.NS,Hi-Tech Pipes Limited,nse_eq,
+HLEGLAS.NS,HLE Glascoat Limited,nse_eq,
+HLVLTD.NS,HLV LIMITED,nse_eq,
+HMAAGRO.NS,HMA Agro Industries Limited,nse_eq,
+HMVL.NS,Hindustan Media Ventures Limited,nse_eq,
+HNDFDS.NS,Hindustan Foods Limited,nse_eq,
+HONDAPOWER.NS,Honda India Power Products Limited,nse_eq,
+HORIZONIND.NS,Horizon Industrial Parks Limited,nse_eq,
+HPAL.NS,HP Adhesives Limited,nse_eq,
+HPIL.NS,Hindprakash Industries Limited,nse_eq,
+HPL.NS,HPL Electric & Power Limited,nse_eq,
+HRYNSHP.NS,Hariyana Ship Breakers Limited,nse_eq,
+HTEL.NS,Hy-Tech Engineers Limited,nse_eq,
+HTMEDIA.NS,HT Media Limited,nse_eq,
+HUBTOWN.NS,Hubtown Limited,nse_eq,
+HUHTAMAKI.NS,Huhtamaki India Limited,nse_eq,
+HYBRIDFIN.NS,Hybrid Financial Services Limited,nse_eq,
+IBULLSLTD.NS,Indiabulls Limited,nse_eq,
+ICEMAKE.NS,Ice Make Refrigeration Limited,nse_eq,
+ICIL.NS,Indo Count Industries Limited,nse_eq,
+ICRA.NS,ICRA Limited,nse_eq,
+IDEAFORGE.NS,Ideaforge Technology Limited,nse_eq,
+IFBAGRO.NS,IFB Agro Industries Limited,nse_eq,
+IFBIND.NS,IFB Industries Limited,nse_eq,
+IFGLEXPOR.NS,IFGL Refractories Limited,nse_eq,
+IGARASHI.NS,Igarashi Motors India Limited,nse_eq,
+IGCL.NS,Indogulf Cropsciences Limited,nse_eq,
+IGLSPIRITS.NS,IGL Spirits Limited,nse_eq,
+IGPL.NS,IG Petrochemicals Limited,nse_eq,
+IIFLCAPS.NS,IIFL Capital Services Limited,nse_eq,
+IIRM.NS,IIRM Holdings India Limited,nse_eq,
+IITL.NS,Industrial Investment Trust Limited,nse_eq,
+IKIO.NS,IKIO Technologies Limited,nse_eq,
+IMAGICAA.NS,Imagicaaworld Entertainment Limited,nse_eq,
+IMFA.NS,Indian Metals & Ferro Alloys Limited,nse_eq,
+IMPAL.NS,India Motor Parts and Accessories Limited,nse_eq,
+INA.NS,Insolation Energy Limited,nse_eq,
+INCREDIBLE.NS,INCREDIBLE INDUSTRIES LIMITED,nse_eq,
+INDBANK.NS,Indbank Merchant Banking Services Limited,nse_eq,
+INDGN.NS,Indegene Limited,nse_eq,
+INDIAGLYCO.NS,India Glycols Limited,nse_eq,
+INDIANCARD.NS,Indian Card Clothing Company Limited,nse_eq,
+INDIANHUME.NS,Indian Hume Pipe Company Limited,nse_eq,
+INDIASHLTR.NS,India Shelter Finance Corporation Limited,nse_eq,
+INDIGOPNTS.NS,Indigo Paints Limited,nse_eq,
+INDIQUBE.NS,Indiqube Spaces Limited,nse_eq,
+INDNIPPON.NS,India Nippon Electricals Limited,nse_eq,
+INDOAMIN.NS,Indo Amines Limited,nse_eq,
+INDOBORAX.NS,Indo Borax & Chemicals Limited,nse_eq,
+INDOCO.NS,Indoco Remedies Limited,nse_eq,
+INDOFARM.NS,Indo Farm Equipment Limited,nse_eq,
+INDOKEM.NS,Indokem Limited,nse_eq,
+INDOMIM.NS,INDO-MIM Limited,nse_eq,
+INDORAMA.NS,Indo Rama Synthetics (India) Limited,nse_eq,
+INDOSTAR.NS,IndoStar Capital Finance Limited,nse_eq,
+INDOTECH.NS,Indo Tech Transformers Limited,nse_eq,
+INDOTHAI.NS,Indo Thai Securities Limited,nse_eq,
+INDOUS.NS,Indo Us Biotech Limited,nse_eq,
+INDOWIND.NS,Indowind Energy Limited,nse_eq,
+INDPRUD.NS,Industrial & Prudential Investment Company Limited,nse_eq,
+INDRAMEDCO.NS,Indraprastha Medical Corporation Limited,nse_eq,
+INDSWFTLAB.NS,Ind-Swift Laboratories Limited,nse_eq,
+INDTERRAIN.NS,Indian Terrain Fashions Limited,nse_eq,
+INDTONER.NS,Indian Toners & Developers Limited,nse_eq,
+INFOBEAN.NS,InfoBeans Technologies Limited,nse_eq,
+INFOMEDIA.NS,Infomedia Press Limited,nse_eq,
+INGERRAND.NS,Ingersoll Rand (India) Limited,nse_eq,
+INNOVACAP.NS,Innova Captab Limited,nse_eq,
+INNOVANA.NS,Innovana Thinklabs Limited,nse_eq,
+INNOVISION.NS,Innovision Limited,nse_eq,
+INOXGREEN.NS,Inox Green Energy Services Limited,nse_eq,
+INSECTICID.NS,Insecticides (India) Limited,nse_eq,
+INSPIRISYS.NS,Inspirisys Solutions Limited,nse_eq,
+INTENTECH.NS,Intense Technologies Limited,nse_eq,
+INTERARCH.NS,Interarch Building Solutions Limited,nse_eq,
+INTLCONV.NS,International Conveyors Limited,nse_eq,
+INVENTURE.NS,Inventure Growth & Securities Limited,nse_eq,
+INVPRECQ.NS,Investment & Precision Castings Limited,nse_eq,
+IOLCP.NS,IOL Chemicals and Pharmaceuticals Limited,nse_eq,
+IONEXCHANG.NS,ION Exchange (India) Limited,nse_eq,
+IPL.NS,India Pesticides Limited,nse_eq,
+IPRINGLTD.NS,IP Rings Limited,nse_eq,
+IRIS.NS,IRIS RegTech Solutions Limited,nse_eq,
+IRISDOREME.NS,Iris Clothings Limited,nse_eq,
+IRMENERGY.NS,IRM Energy Limited,nse_eq,
+ISGEC.NS,Isgec Heavy Engineering Limited,nse_eq,
+ISHANCH.NS,Ishan Dyes and Chemicals Limited,nse_eq,
+ISTLTD.NS,I S T Limited,nse_eq,
+ITDC.NS,India Tourism Development Corporation Limited,nse_eq,
+ITL.NS,ITL Industries Limited,nse_eq,
+IVALUE.NS,Ivalue Infosolutions Limited,nse_eq,
+IVC.NS,IL&FS Investment Managers Limited,nse_eq,
+IVP.NS,IVP Limited,nse_eq,
+IWP.NS,The Indian Wood Products Company Limited,nse_eq,
+IXIGO.NS,Le Travenues Technology Limited,nse_eq,
+IZMO.NS,IZMO Limited,nse_eq,
+JAGRAN.NS,Jagran Prakashan Limited,nse_eq,
+JAGSNPHARM.NS,Jagsonpal Pharmaceuticals Limited,nse_eq,
+JAIBALAJI.NS,Jai Balaji Industries Limited,nse_eq,
+JAICORPLTD.NS,Jai Corp Limited,nse_eq,
+JAIPURKURT.NS,Nandani Creation Limited,nse_eq,
+JAMNAAUTO.NS,Jamna Auto Industries Limited,nse_eq,
+JARO.NS,Jaro Institute of Technology Management and Research Limited,nse_eq,
+JASH.NS,Jash Engineering Limited,nse_eq,
+JAYAGROGN.NS,Jayant Agro Organics Limited,nse_eq,
+JAYBARMARU.NS,Jay Bharat Maruti Limited,nse_eq,
+JAYKAY.NS,Jaykay Enterprises Limited,nse_eq,
+JAYNECOIND.NS,Jayaswal Neco Industries Limited,nse_eq,
+JAYSREETEA.NS,Jayshree Tea & Industries Limited,nse_eq,
+JENBURPH.NS,Jenburkt Pharmaceuticals Limited,nse_eq,
+JETFREIGHT.NS,Jet Freight Logistics Limited,nse_eq,
+JGCHEM.NS,J.G.Chemicals Limited,nse_eq,
+JINDALPHOT.NS,Jindal Photo Limited,nse_eq,
+JINDALPOLY.NS,Jindal Poly Films Limited,nse_eq,
+JINDRILL.NS,Jindal Drilling And Industries Limited,nse_eq,
+JINDWORLD.NS,Jindal Worldwide Limited,nse_eq,
+JISLDVREQS.NS,Jain Irrigation Systems Limited,nse_eq,
+JISLJALEQS.NS,Jain Irrigation Systems Limited,nse_eq,
+JITFINFRA.NS,JITF Infralogistics Limited,nse_eq,
+JKIL.NS,J.Kumar Infraprojects Limited,nse_eq,
+JKIPL.NS,Jinkushal Industries Limited,nse_eq,
+JKLAKSHMI.NS,JK Lakshmi Cement Limited,nse_eq,
+JKPAPER.NS,JK Paper Limited,nse_eq,
+JKSHAH.NS,J.K.Shah Commerce Education Limited,nse_eq,
+JLHL.NS,Jupiter Life Line Hospitals Limited,nse_eq,
+JMA.NS,Jullundur Motor Agency (Delhi) Limited,nse_eq,
+JNKINDIA.NS,JNK India Limited,nse_eq,
+JNPR.NS,Juniper Green Energy Limited,nse_eq,
+JOCIL.NS,Jocil Limited,nse_eq,
+JPL.NS,Jio Platforms Limited,nse_eq,
+JPOLYINVST.NS,Jindal Poly Investment and Finance Company Limited,nse_eq,
+JSFB.NS,Jana Small Finance Bank Limited,nse_eq,
+JSLL.NS,Jeena Sikho Lifecare Limited,nse_eq,
+JSWDULUX.NS,JSW Dulux Limited,nse_eq,
+JSWHL.NS,JSW Holdings Limited,nse_eq,
+JTEKTINDIA.NS,Jtekt India Limited,nse_eq,
+JTLIND.NS,JTL INDUSTRIES LIMITED,nse_eq,
+JUBLCPL.NS,Jubilant Agri and Consumer Products Limited,nse_eq,
+JUBLPHARMA.NS,Jubilant Pharmova Limited,nse_eq,
+JUNIPER.NS,Juniper Hotels Limited,nse_eq,
+JUSTDIAL.NS,Just Dial Limited,nse_eq,
+JYOTHYLAB.NS,Jyothy Labs Limited,nse_eq,
+JYOTIRES.NS,Jyoti Resins & Adhesives Limited,nse_eq,
+JYOTISTRUC.NS,Jyoti Structures Limited,nse_eq,
+KAKATCEM.NS,Kakatiya Cement Sugar & Industries Limited,nse_eq,
+KALAMANDIR.NS,Sai Silks (Kalamandir) Limited,nse_eq,
+KALPATARU.NS,Kalpataru Limited,nse_eq,
+KAMAHOLD.NS,Kama Holdings Limited,nse_eq,
+KAMANWALA.NS,Kamanwala Housing Construction Limited,nse_eq,
+KAMATHOTEL.NS,Kamat Hotels (I) Limited,nse_eq,
+KAMDHENU.NS,Kamdhenu Limited,nse_eq,
+KAMOPAINTS.NS,Kamdhenu Ventures Limited,nse_eq,
+KANANIIND.NS,Kanani Industries Limited,nse_eq,
+KANCHI.NS,Kanchi Karpooram Limited,nse_eq,
+KANCOTEA.NS,Kanco Tea & Industries Limited,nse_eq,
+KANOHAR.NS,Kanohar Electricals Limited,nse_eq,
+KANPRPLA.NS,Kanpur Plastipack Limited,nse_eq,
+KANSAINER.NS,Kansai Nerolac Paints Limited,nse_eq,
+KAPSTON.NS,Kapston Services Limited,nse_eq,
+KARAMTARA.NS,Karamtara Engineering Limited,nse_eq,
+KARMAENG.NS,Karma Energy Limited,nse_eq,
+KAUSHALYA.NS,Kaushalya Infrastructure Development Corporation Limited,nse_eq,
+KCP.NS,KCP Limited,nse_eq,
+KCPSUGIND.NS,KCP Sugar and Industries Corporation Limited,nse_eq,
+KDDL.NS,KDDL Limited,nse_eq,
+KDGREEN.NS,KD Green Industries Limited,nse_eq,
+KECL.NS,Kirloskar Electric Company Limited,nse_eq,
+KEEPLEARN.NS,DSJ Keep Learning Limited,nse_eq,
+KELLTONTEC.NS,Kellton Tech Solutions Limited,nse_eq,
+KENNAMET.NS,Kennametal India Limited,nse_eq,
+KERNEX.NS,Kernex Microsystems (India) Limited,nse_eq,
+KESORAMIND.NS,Kesoram Industries Limited,nse_eq,
+KEYFINSERV.NS,Keynote Financial Services Limited,nse_eq,
+KHADIM.NS,Khadim India Limited,nse_eq,
+KHAICHEM.NS,Khaitan Chemicals & Fertilizers Limited,nse_eq,
+KHAITANLTD.NS,Khaitan (India) Limited,nse_eq,
+KHANDSE.NS,Khandwala Securities Limited,nse_eq,
+KHAZANCHI.NS,Khazanchi Jewellers Limited,nse_eq,
+KICL.NS,Kalyani Investment Company Limited,nse_eq,
+KILITCH.NS,Kilitch Drugs (India) Limited,nse_eq,
+KINGFA.NS,Kingfa Science & Technology (India) Limited,nse_eq,
+KIOCL.NS,KIOCL Limited,nse_eq,
+KIRANVYPAR.NS,Kiran Vyapar Limited,nse_eq,
+KIRIINDUS.NS,Kiri Industries Limited,nse_eq,
+KIRLFER.NS,Kirloskar Ferrous Industries Limited,nse_eq,
+KIRLOSIND.NS,Kirloskar Industries Limited,nse_eq,
+KIRLPNU.NS,Kirloskar Pneumatic Company Limited,nse_eq,
+KISSHT.NS,OnEMI Technology Solutions Limited,nse_eq,
+KITEX.NS,Kitex Garments Limited,nse_eq,
+KJMCFIN.NS,KJMC Financial Services Limited,nse_eq,
+KKCL.NS,Kewal Kiran Clothing Limited,nse_eq,
+KLBRENG-B.NS,Kilburn Engineering Limited,nse_eq,
+KMCSHIL.NS,K M C Speciality Hospitals (India) Limited,nse_eq,
+KMEW.NS,Knowledge Marine & Engineering Works Limited,nse_eq,
+KMSUGAR.NS,K.M.Sugar Mills Limited,nse_eq,
+KNACK.NS,Knack Packaging Limited,nse_eq,
+KNAGRI.NS,KN Agri Resources Limited,nse_eq,
+KNRCON.NS,KNR Constructions Limited,nse_eq,
+KOHINOOR.NS,Kohinoor Foods Limited,nse_eq,
+KOKUYOCMLN.NS,Kokuyo Camlin Limited,nse_eq,
+KOLTEPATIL.NS,Kolte - Patil Developers Limited,nse_eq,
+KOPRAN.NS,Kopran Limited,nse_eq,
+KOTARISUG.NS,Kothari Sugars And Chemicals Limited,nse_eq,
+KOTHARIPET.NS,Kothari Petrochemicals Limited,nse_eq,
+KOTHARIPRO.NS,Kothari Products Limited,nse_eq,
+KOTIC.NS,Kothari Industrial Corporation Limited,nse_eq,
+KOTYARK.NS,Kotyark Industries Limited,nse_eq,
+KOVAI.NS,Kovai Medical Center & Hospital Limited,nse_eq,
+KPEL.NS,K.P. Energy Limited,nse_eq,
+KPIGREEN.NS,KPI Green Energy Limited,nse_eq,
+KPL.NS,Kwality Pharmaceuticals Limited,nse_eq,
+KRBL.NS,KRBL Limited,nse_eq,
+KREBSBIO.NS,Krebs Biochemicals and Industries Limited,nse_eq,
+KRIDHANINF.NS,Kridhan Infra Limited,nse_eq,
+KRISHANA.NS,Krishana Phoschem Limited,nse_eq,
+KRISHIVAL.NS,Krishival Foods Limited,nse_eq,
+KRISHNADEF.NS,Krishna Defence And Allied Industries Limited,nse_eq,
+KRITI.NS,Kriti Industries (India) Limited,nse_eq,
+KRITIKA.NS,Kritika Wires Limited,nse_eq,
+KRITINUT.NS,Kriti Nutrients Limited,nse_eq,
+KRN.NS,KRN Heat Exchanger and Refrigeration Limited,nse_eq,
+KRONOX.NS,Kronox Lab Sciences Limited,nse_eq,
+KROSS.NS,Kross Limited,nse_eq,
+KRSNAA.NS,Krsnaa Diagnostics Limited,nse_eq,
+KRYSTAL.NS,Krystal Integrated Services Limited,nse_eq,
+KSCL.NS,Kaveri Seed Company Limited,nse_eq,
+KSE.NS,KSE Limited,nse_eq,
+KSHINTL.NS,KSH International Limited,nse_eq,
+KSL.NS,Kalyani Steels Limited,nse_eq,
+KSOLVES.NS,Ksolves India Limited,nse_eq,
+KTKBANK.NS,The Karnataka Bank Limited,nse_eq,
+KUANTUM.NS,Kuantum Papers Limited,nse_eq,
+KUSUMGAR.NS,Kusumgar Limited,nse_eq,
+KWIL.NS,Kwality Wall's (India) Limited,nse_eq,
+LAGNAM.NS,Lagnam Spintex Limited,nse_eq,
+LAHOTIOV.NS,Lahoti Overseas Limited,nse_eq,
+LAKSHMIMIL.NS,Lakshmi Mills Company Limited,nse_eq,
+LALITHAA.NS,Lalithaa Jewellery Mart Limited,nse_eq,
+LAMBODHARA.NS,Lambodhara Textiles Limited,nse_eq,
+LANCER.NS,Lancer Container Lines Limited,nse_eq,
+LANDMARK.NS,Landmark Cars Limited,nse_eq,
+LAOPALA.NS,La Opala RG Limited,nse_eq,
+LASERPOWER.NS,Laser Power & Infra Limited,nse_eq,
+LATENTVIEW.NS,Latent View Analytics Limited,nse_eq,
+LATTEYS.NS,Latteys Industries Limited,nse_eq,
+LAXMICOT.NS,Laxmi Cotspin Limited,nse_eq,
+LAXMIDENTL.NS,Laxmi Dental Limited,nse_eq,
+LAXMIINDIA.NS,Laxmi India Finance Limited,nse_eq,
+LCCINFOTEC.NS,LCC Infotech Limited,nse_eq,
+LCCPROJECT.NS,LCC Projects Limited,nse_eq,
+LCL.NS,Lohia Corp Limited,nse_eq,
+LEAPIND.NS,LEAP India Limited,nse_eq,
+LEENEE.NS,Lee & Nee Softwares Exports Limited,nse_eq,
+LEXUS.NS,Lexus Granito (India) Limited,nse_eq,
+LFIC.NS,Lakshmi Finance & Industrial Corporation Limited,nse_eq,
+LGBBROSLTD.NS,LG Balakrishnan & Bros Limited,nse_eq,
+LIBAS.NS,Libas Consumer Products Limited,nse_eq,
+LIBERTSHOE.NS,Liberty Shoes Limited,nse_eq,
+LIKHITHA.NS,Likhitha Infrastructure Limited,nse_eq,
+LINC.NS,Linc Limited,nse_eq,
+LINCOLN.NS,Lincoln Pharmaceuticals Limited,nse_eq,
+LKPSEC.NS,LKP Securities Limited,nse_eq,
+LLOYDSENGG.NS,LLOYDS ENGINEERING WORKS LIMITED,nse_eq,
+LLOYDSENT.NS,Lloyds Enterprises Limited,nse_eq,
+LMW.NS,LMW Limited,nse_eq,
+LOKESHMACH.NS,Lokesh Machines Limited,nse_eq,
+LORDSCHLO.NS,Lords Chloro Alkali Limited,nse_eq,
+LOTUSCHO.NS,Lotus Chocolate Company Limited,nse_eq,
+LOTUSDEV.NS,Sri Lotus Developers and Realty Limited,nse_eq,
+LOTUSEYE.NS,Lotus Eye Hospital and Institute Limited,nse_eq,
+LOVABLE.NS,Lovable Lingerie Limited,nse_eq,
+LOYALTEX.NS,Loyal Textile Mills Limited,nse_eq,
+LPDC.NS,Landmark Property Development Company Limited,nse_eq,
+LUMAXIND.NS,Lumax Industries Limited,nse_eq,
+LUMAXTECH.NS,Lumax Auto Technologies Limited,nse_eq,
+LUMINO.NS,Lumino Industries Limited,nse_eq,
+LUXIND.NS,Lux Industries Limited,nse_eq,
+LXCHEM.NS,Laxmi Organic Industries Limited,nse_eq,
+MAANALU.NS,Maan Aluminium Limited,nse_eq,
+MACPOWER.NS,Macpower CNC Machines Limited,nse_eq,
+MADHAV.NS,Madhav Marbles and Granites Limited,nse_eq,
+MADHAVIPL.NS,Madhav Infra Projects Limited,nse_eq,
+MADHUCON.NS,Madhucon Projects Limited,nse_eq,
+MADRASFERT.NS,Madras Fertilizers Limited,nse_eq,
+MAFATIND.NS,Mafatlal Industries Limited,nse_eq,
+MAGADSUGAR.NS,Magadh Sugar & Energy Limited,nse_eq,
+MAGNUM.NS,Magnum Ventures Limited,nse_eq,
+MAHACOAL.NS,Mahanadi Coalfields Limited,nse_eq,
+MAHAPEXLTD.NS,Maha Rashtra Apex Corporation Limited,nse_eq,
+MAHEPC.NS,Mahindra EPC Irrigation Limited,nse_eq,
+MAHESHWARI.NS,Maheshwari Logistics Limited,nse_eq,
+MAHLIFE.NS,Mahindra Lifespace Developers Limited,nse_eq,
+MAHLOG.NS,Mahindra Logistics Limited,nse_eq,
+MAHSCOOTER.NS,Maharashtra Scooters Limited,nse_eq,
+MAHSEAMLES.NS,Maharashtra Seamless Limited,nse_eq,
+MAITHANALL.NS,Maithan Alloys Limited,nse_eq,
+MAJESAUT.NS,Majestic Auto Limited,nse_eq,
+MALLCOM.NS,Mallcom (India) Limited,nse_eq,
+MALUPAPER.NS,Malu Paper Mills Limited,nse_eq,
+MAMATA.NS,Mamata Machinery Limited,nse_eq,
+MANAKALUCO.NS,Manaksia Aluminium Company Limited,nse_eq,
+MANAKCOAT.NS,Manaksia Coated Metals & Industries Limited,nse_eq,
+MANAKSIA.NS,Manaksia Limited,nse_eq,
+MANALIPETC.NS,Manali Petrochemicals Limited,nse_eq,
+MANBA.NS,Manba Finance Limited,nse_eq,
+MANCREDIT.NS,Mangal Credit and Fincorp Limited,nse_eq,
+MANGALAM.NS,Mangalam Drugs And Organics Limited,nse_eq,
+MANGLMCEM.NS,Mangalam Cement Limited,nse_eq,
+MANIKA.NS,Manika Plastech Limited,nse_eq,
+MANINDS.NS,Man Industries (India) Limited,nse_eq,
+MANINFRA.NS,Man Infraconstruction Limited,nse_eq,
+MANIPALHOS.NS,Manipal Health Enterprises Limited,nse_eq,
+MANOMAY.NS,Manomay Tex India Limited,nse_eq,
+MANORAMA.NS,Manorama Industries Limited,nse_eq,
+MANORG.NS,Mangalam Organics Limited,nse_eq,
+MANYAVAR.NS,Vedant Fashions Limited,nse_eq,
+MAPMYINDIA.NS,C.E. Info Systems Limited,nse_eq,
+MARALOVER.NS,Maral Overseas Limited,nse_eq,
+MARATHON.NS,Marathon Nextgen Realty Limited,nse_eq,
+MARINE.NS,Marine Electricals (India) Limited,nse_eq,
+MARKOLINES.NS,Markolines Pavement Technologies Limited,nse_eq,
+MARKSANS.NS,Marksans Pharma Limited,nse_eq,
+MARSONS.NS,Marsons Limited,nse_eq,
+MASFIN.NS,MAS Financial Services Limited,nse_eq,
+MASKINVEST.NS,Mask Investments Limited,nse_eq,
+MASTEK.NS,Mastek Limited,nse_eq,
+MASTERTR.NS,Master Trust Limited,nse_eq,
+MATRIMONY.NS,Matrimony.Com Limited,nse_eq,
+MAXESTATES.NS,Max Estates Limited,nse_eq,
+MAXIND.NS,Max India Limited,nse_eq,
+MAYURUNIQ.NS,Mayur Uniquoters Ltd,nse_eq,
+MAZDA.NS,Mazda Limited,nse_eq,
+MBAPL.NS,Madhya Bharat Agro Products Limited,nse_eq,
+MBEL.NS,M & B Engineering Limited,nse_eq,
+MBLINFRA.NS,MBL Infrastructure Limited,nse_eq,
+MCCHRLS-B.NS,Mac Charles India Limited,nse_eq,
+MCL.NS,M TEK COPPER LIMITED,nse_eq,
+MCLEODRUSS.NS,Mcleod Russel India Limited,nse_eq,
+MCLOUD.NS,Magellanic Cloud Limited,nse_eq,
+MEDIASSIST.NS,Medi Assist Healthcare Services Limited,nse_eq,
+MEDICAPQ.NS,Medi Caps Limited,nse_eq,
+MEDICO.NS,Medico Remedies Limited,nse_eq,
+MEDPLUS.NS,Medplus Health Services Limited,nse_eq,
+MEGASTAR.NS,Megastar Foods Limited,nse_eq,
+MEIL.NS,Mangal Electrical Industries Limited,nse_eq,
+MENONBE.NS,Menon Bearings Limited,nse_eq,
+MERCANTILE.NS,Mercantile Ventures Limited,nse_eq,
+MERCURYEV.NS,Mercury Ev-Tech Limited,nse_eq,
+METROBRAND.NS,Metro Brands Limited,nse_eq,
+METROGLOBL.NS,Metroglobal Limited,nse_eq,
+METROPOLIS.NS,Metropolis Healthcare Limited,nse_eq,
+MFML.NS,Mahalaxmi Fabric Mills Limited,nse_eq,
+MGEL.NS,Mangalam Global Enterprise Limited,nse_eq,
+MHLXMIRU.NS,Mahalaxmi Rubtech Limited,nse_eq,
+MHRIL.NS,Mahindra Holidays & Resorts India Limited,nse_eq,
+MICEL.NS,MIC Electronics Limited,nse_eq,
+MIDHANI.NS,Mishra Dhatu Nigam Limited,nse_eq,
+MIIL.NS,Meghna Infracon Infrastructure Limited,nse_eq,
+MILKYMIST.NS,Milky Mist Dairy Food Limited,nse_eq,
+MINALIND.NS,Minal Industries Limited,nse_eq,
+MINDTECK.NS,Mindteck (India) Limited,nse_eq,
+MIRZAINT.NS,Mirza International Limited,nse_eq,
+MITCON.NS,MITCON Consultancy & Engineering Services Limited,nse_eq,
+MITSU.NS,Mitsu Chem Plast Limited,nse_eq,
+MITTAL.NS,Mittal Life Style Limited,nse_eq,
+MKEXIM.NS,M.K. Exim (India) Limited,nse_eq,
+MKJEWELS.NS,M. K. Sons Fine Jewels Limited,nse_eq,
+MKPL.NS,M K Proteins Limited,nse_eq,
+MLKFOOD.NS,Milkfood Limited,nse_eq,
+MMFL.NS,MM Forgings Limited,nse_eq,
+MMP.NS,MMP Industries Limited,nse_eq,
+MOBIKWIK.NS,One Mobikwik Systems Limited,nse_eq,
+MODINATUR.NS,Modi Naturals Limited,nse_eq,
+MODIRUBBER.NS,Modi Rubber Limited,nse_eq,
+MODIS.NS,Modis Navnirman Limited,nse_eq,
+MODTHREAD.NS,Modern Threads (India) Limited,nse_eq,
+MOHITE.NS,Mohite Industries Limited,nse_eq,
+MOHITIND.NS,Mohit Industries Limited,nse_eq,
+MOIL.NS,MOIL Limited,nse_eq,
+MOKSH.NS,Moksh Ornaments Limited,nse_eq,
+MOL.NS,Meghmani Organics Limited,nse_eq,
+MOLBIO.NS,Molbio Diagnostics Limited,nse_eq,
+MOLDTECH.NS,Mold-Tek Technologies Limited,nse_eq,
+MOLDTKPAC.NS,Mold-Tek Packaging Limited,nse_eq,
+MOMSBELIEF.NS,Rays of Belief Limited,nse_eq,
+MONARCH.NS,Monarch Networth Capital Limited,nse_eq,
+MONEYBOXX.NS,Moneyboxx Finance Limited,nse_eq,
+MONEYVIEW.NS,Moneyview Limited,nse_eq,
+MONTECARLO.NS,Monte Carlo Fashions Limited,nse_eq,
+MOSCHIP.NS,Moschip Technologies Limited,nse_eq,
+MOTISONS.NS,Motisons Jewellers Limited,nse_eq,
+MOTOGENFIN.NS,The Motor & General Finance Limited,nse_eq,
+MPDL.NS,MPDL Limited,nse_eq,
+MPIMANIPAL.NS,Manipal Payment and Identity Solutions Limited,nse_eq,
+MPSLTD.NS,MPS Limited,nse_eq,
+MROTEK.NS,MRO-TEK Networks Limited,nse_eq,
+MSL.NS,Mangalam Seeds Limited,nse_eq,
+MSPL.NS,MSP Steel & Power Limited,nse_eq,
+MSTCLTD.NS,Mstc Limited,nse_eq,
+MTNL.NS,Mahanagar Telephone Nigam Limited,nse_eq,
+MUFIN.NS,Mufin Green Finance Limited,nse_eq,
+MUFTI.NS,Credo Brands Marketing Limited,nse_eq,
+MUKANDLTD.NS,Mukand Limited,nse_eq,
+MUKESHB.NS,Mukesh Babu Financial Services Limited,nse_eq,
+MUKTAARTS.NS,Mukta Arts Limited,nse_eq,
+MUNJALAU.NS,Munjal Auto Industries Limited,nse_eq,
+MUNJALSHOW.NS,Munjal Showa Limited,nse_eq,
+MURUDCERA.NS,Murudeshwar Ceramics Limited,nse_eq,
+MUTHOOTCAP.NS,Muthoot Capital Services Limited,nse_eq,
+MUTHOOTMF.NS,Muthoot Microfin Limited,nse_eq,
+MVELECTRO.NS,MV Electrosystems Limited,nse_eq,
+MVGJL.NS,Manoj Vaibhav Gems N Jewellers Limited,nse_eq,
+MWL.NS,Mangalam Worldwide Limited,nse_eq,
+MYSORPETRO.NS,Mysore Petro Chemicals Limited,nse_eq,
+NACLIND.NS,NACL Industries Limited,nse_eq,
+NAGREEKCAP.NS,Nagreeka Capital & Infrastructure Limited,nse_eq,
+NAGREEKEXP.NS,Nagreeka Exports Limited,nse_eq,
+NAHARCAP.NS,Nahar Capital and Financial Services Limited,nse_eq,
+NAHARINDUS.NS,Nahar Industrial Enterprises Limited,nse_eq,
+NAHARPOLY.NS,Nahar Poly Films Limited,nse_eq,
+NAHARSPING.NS,Nahar Spinning Mills Limited,nse_eq,
+NARMADA.NS,Narmada Agrobase Limited,nse_eq,
+NATHBIOGEN.NS,Nath Bio-Genes (India) Limited,nse_eq,
+NAVKARCORP.NS,Navkar Corporation Limited,nse_eq,
+NAVKARURB.NS,Navkar Urbanstructure Limited,nse_eq,
+NAVNETEDUL.NS,Navneet Education Limited,nse_eq,
+NAZARA.NS,Nazara Technologies Limited,nse_eq,
+NBIFIN.NS,N. B. I. Industrial Finance Company Limited,nse_eq,
+NCLIND.NS,NCL Industries Limited,nse_eq,
+NDGL.NS,Naga Dhunseri Group Limited,nse_eq,
+NDL.NS,Nandan Denim Limited,nse_eq,
+NDLVENTURE.NS,NDL Ventures Limited,nse_eq,
+NDRAUTO.NS,Ndr Auto Components Limited,nse_eq,
+NDTV.NS,New Delhi Television Limited,nse_eq,
+NEAGI.NS,Neelamalai Agro Industries Limited,nse_eq,
+NECCLTD.NS,North Eastern Carrying Corporation Limited,nse_eq,
+NECLIFE.NS,Nectar Lifesciences Limited,nse_eq,
+NELCAST.NS,Nelcast Limited,nse_eq,
+NELCO.NS,NELCO Limited,nse_eq,
+NEOGEN.NS,Neogen Chemicals Limited,nse_eq,
+NEPHROPLUS.NS,Nephrocare Health Services Limited,nse_eq,
+NESCO.NS,Nesco Limited,nse_eq,
+NETWORK18.NS,Network18 Media & Investments Limited,nse_eq,
+NEWGEN.NS,Newgen Software Technologies Limited,nse_eq,
+NEXTMEDIA.NS,Next Mediaworks Limited,nse_eq,
+NFL.NS,National Fertilizers Limited,nse_eq,
+NGIL.NS,Nakoda Group of Industries Limited,nse_eq,
+NGLFINE.NS,NGL Fine-Chem Limited,nse_eq,
+NIBE.NS,NIBE Limited,nse_eq,
+NIBL.NS,NRB Industrial Bearings Limited,nse_eq,
+NICCOPAR.NS,Nicco Parks & Resorts Limited,nse_eq,
+NIITLTD.NS,NIIT Limited,nse_eq,
+NIITMTS.NS,NIIT Learning Systems Limited,nse_eq,
+NILAINFRA.NS,Nila Infrastructures Limited,nse_eq,
+NILASPACES.NS,Nila Spaces Limited,nse_eq,
+NILE.NS,Nile Limited,nse_eq,
+NILKAMAL.NS,Nilkamal Limited,nse_eq,
+NIMBSPROJ.NS,Nimbus Projects Limited,nse_eq,
+NINSYS.NS,NINtec Systems Limited,nse_eq,
+NIPPOBATRY.NS,Indo-National Limited,nse_eq,
+NIRAJ.NS,Niraj Cement Structurals Limited,nse_eq,
+NIRLON.NS,Nirlon Limited,nse_eq,
+NITCO.NS,Nitco Limited,nse_eq,
+NITINSPIN.NS,Nitin Spinners Limited,nse_eq,
+NITIRAJ.NS,Nitiraj Engineers Limited,nse_eq,
+NITTAGELA.NS,Nitta Gelatin India Limited,nse_eq,
+NITYAS.NS,Nityas Gems and Jewellery Limited,nse_eq,
+NIVABUPA.NS,Niva Bupa Health Insurance Company Limited,nse_eq,
+NKIND.NS,NK Industries Limited,nse_eq,
+NOCIL.NS,NOCIL Limited,nse_eq,
+NOIDATOLL.NS,Noida Toll Bridge Company Limited,nse_eq,
+NORBTEAEXP.NS,Norben Tea & Exports Limited,nse_eq,
+NORTHARC.NS,Northern Arc Capital Limited,nse_eq,
+NOVAAGRI.NS,Nova Agritech Limited,nse_eq,
+NPST.NS,Network People Services Technologies Limited,nse_eq,
+NRAIL.NS,N R Agarwal Industries Limited,nse_eq,
+NRBBEARING.NS,NRB Bearing Limited,nse_eq,
+NRL.NS,Nupur Recyclers Limited,nse_eq,
+NSIL.NS,Nalwa Sons Investments Limited,nse_eq,
+NTCIND.NS,NTC Industries Limited,nse_eq,
+NUCLEUS.NS,Nucleus Software Exports Limited,nse_eq,
+OAL.NS,Oriental Aromatics Limited,nse_eq,
+OBCL.NS,OBCL Limited,nse_eq,
+OCCLLTD.NS,OCCL Limited,nse_eq,
+ODIGMA.NS,Odigma Consultancy Solutions Limited,nse_eq,
+ODYCORP.NS,Odyssey Corporation Limited,nse_eq,
+OILCOUNTUB.NS,Oil Country Tubular Limited,nse_eq,
+OMAXAUTO.NS,Omax Autos Limited,nse_eq,
+OMAXE.NS,Omaxe Limited,nse_eq,
+OMINFRAL.NS,OM INFRA LIMITED,nse_eq,
+OMPOWER.NS,Om Power Transmission Limited,nse_eq,
+ONEGLOBAL.NS,One Global Service Provider Limited,nse_eq,
+ONEPOINT.NS,One Point One Solutions Limited,nse_eq,
+ONIDA.NS,Onida Electronics Limited,nse_eq,
+ONIXSOLAR.NS,Onix Solar Energy Limited,nse_eq,
+ONMOBILE.NS,OnMobile Global Limited,nse_eq,
+OPTIEMUS.NS,Optiemus Infracom Limited,nse_eq,
+ORBTEXP.NS,Orbit Exports Limited,nse_eq,
+ORCHASP.NS,Orchasp Limited,nse_eq,
+ORCHPHARMA.NS,Orchid Pharma Limited,nse_eq,
+ORICONENT.NS,Oricon Enterprises Limited,nse_eq,
+ORIENTALTL.NS,Oriental Trimex Limited,nse_eq,
+ORIENTBELL.NS,Orient Bell Limited,nse_eq,
+ORIENTCABL.NS,Orient Cables (India) Limited,nse_eq,
+ORIENTCEM.NS,Orient Cement Limited,nse_eq,
+ORIENTCER.NS,ORIENT CERATECH LIMITED,nse_eq,
+ORIENTELEC.NS,Orient Electric Limited,nse_eq,
+ORIENTHOT.NS,Oriental Hotels Limited,nse_eq,
+ORIENTLTD.NS,Orient Press Limited,nse_eq,
+ORIENTPPR.NS,Orient Paper & Industries Limited,nse_eq,
+ORIENTTECH.NS,Orient Technologies Limited,nse_eq,
+ORIRAIL.NS,Oriental Rail Infrastructure Limited,nse_eq,
+ORISSAMINE.NS,The Orissa Minerals Development Company Limited,nse_eq,
+ORKLAINDIA.NS,Orkla India Limited,nse_eq,
+ORTINGLOBE.NS,ORTIN GLOBAL LIMITED,nse_eq,
+OSWALAGRO.NS,Oswal Agro Mills Limited,nse_eq,
+OSWALGREEN.NS,Oswal Greentech Limited,nse_eq,
+OSWALPUMPS.NS,Oswal Pumps Limited,nse_eq,
+OSWALSEEDS.NS,ShreeOswal Seeds And Chemicals Limited,nse_eq,
+PACEDIGITK.NS,Pace Digitek Limited,nse_eq,
+PACIFICI.NS,Pacific Industries Limited,nse_eq,
+PAISALO.NS,Paisalo Digital Limited,nse_eq,
+PAKKA.NS,PAKKA LIMITED,nse_eq,
+PALASHSECU.NS,Palash Securities Limited,nse_eq,
+PALREDTEC.NS,Palred Technologies Limited,nse_eq,
+PANACEABIO.NS,Panacea Biotec Limited,nse_eq,
+PANAMAPET.NS,Panama Petrochem Limited,nse_eq,
+PANCHMAHQ.NS,Panchmahal Steel Limited,nse_eq,
+PANORAMA.NS,Panorama Studios International Limited,nse_eq,
+PANSARI.NS,Pansari Developers Limited,nse_eq,
+PARACABLES.NS,Paramount Communications Limited,nse_eq,
+PARAGMILK.NS,Parag Milk Foods Limited,nse_eq,
+PARAS.NS,Paras Defence and Space Technologies Limited,nse_eq,
+PARASHLTH.NS,Paras Healthcare Limited,nse_eq,
+PARASPETRO.NS,Paras Petrofils Limited,nse_eq,
+PARIN.NS,Parin Enterprises Limited,nse_eq,
+PARKHOSPS.NS,Park Medi World Limited,nse_eq,
+PARKHOTELS.NS,Apeejay Surrendra Park Hotels Limited,nse_eq,
+PARNAXLAB.NS,Parnax Lab Limited,nse_eq,
+PASHUPATI.NS,Pashupati Cotspin Limited,nse_eq,
+PASUPTAC.NS,Pasupati Acrylon Limited,nse_eq,
+PATELENG.NS,Patel Engineering Limited,nse_eq,
+PATELRMART.NS,Patel Retail Limited,nse_eq,
+PATINTLOG.NS,Patel Integrated Logistics Limited,nse_eq,
+PAUSHAKLTD.NS,Paushak Limited,nse_eq,
+PAVNAIND.NS,Pavna Industries Limited,nse_eq,
+PBMPOLY.NS,PBM Polytex Limited,nse_eq,
+PCJEWELLER.NS,PC Jeweller Limited,nse_eq,
+PDMJEPAPER.NS,Pudumjee Paper Products Limited,nse_eq,
+PDSL.NS,PDS Limited,nse_eq,
+PEARLPOLY.NS,Pearl Polymers Limited,nse_eq,
+PENIND.NS,Pennar Industries Limited,nse_eq,
+PENINLAND.NS,Peninsula Land Limited,nse_eq,
+PERMAGN.NS,Permanent Magnets Limited,nse_eq,
+PERNIASPOP.NS,Purple Style Labs Limited,nse_eq,
+PFIZER.NS,Pfizer Limited,nse_eq,
+PFS.NS,PTC India Financial Services Limited,nse_eq,
+PGHH.NS,Procter & Gamble Hygiene and Health Care Limited,nse_eq,
+PGHL.NS,Procter & Gamble Health Limited,nse_eq,
+PGIL.NS,Pearl Global Industries Limited,nse_eq,
+PHOENXINTL.NS,Phoenix International Limited,nse_eq,
+PICCADIL.NS,Piccadily Agro Industries Limited,nse_eq,
+PIGL.NS,Power & Instrumentation (Gujarat) Limited,nse_eq,
+PILANIINVS.NS,Pilani Investment and Industries Corporation Limited,nse_eq,
+PILITA.NS,PIL ITALICA LIFESTYLE LIMITED,nse_eq,
+PIONEEREMB.NS,Pioneer Embroideries Limited,nse_eq,
+PIONRINV.NS,Pioneer Investcorp Limited,nse_eq,
+PITTIENG.NS,Pitti Engineering Limited,nse_eq,
+PIXTRANS.NS,Pix Transmissions Limited,nse_eq,
+PLASTIBLEN.NS,Plastiblends India Limited,nse_eq,
+PLATIND.NS,Platinum Industries Limited,nse_eq,
+PLAZACABLE.NS,Plaza Wires Limited,nse_eq,
+PML.NS,Paul Merchants Limited,nse_eq,
+PNBGILTS.NS,PNB Gilts Limited,nse_eq,
+PNC.NS,PNC Media and Entertainment Limited,nse_eq,
+PNCINFRA.NS,PNC Infratech Limited,nse_eq,
+PNGJL.NS,P N Gadgil Jewellers Limited,nse_eq,
+PNGSREVA.NS,PNGS Reva Diamond Jewellery Limited,nse_eq,
+POCL.NS,Pondy Oxides & Chemicals Limited,nse_eq,
+PODDARMENT.NS,Poddar Pigments Limited,nse_eq,
+POEL.NS,POCL Enterprises Limited,nse_eq,
+POKARNA.NS,Pokarna Limited,nse_eq,
+POLYPLEX.NS,Polyplex Corporation Limited,nse_eq,
+POLYSPIN.NS,Polyspin Exports Limited,nse_eq,
+PONNIERODE.NS,Ponni Sugars (Erode) Limited,nse_eq,
+POWERICA.NS,Powerica Limited,nse_eq,
+POWERMECH.NS,Power Mech Projects Limited,nse_eq,
+PPAP.NS,PPAP Automotive Limited,nse_eq,
+PPL.NS,Prakash Pipes Limited,nse_eq,
+PRABHA.NS,Prabha Energy Limited,nse_eq,
+PRADPME.NS,Pradeep Metals Limited,nse_eq,
+PRAENG.NS,Prajay Engineers Syndicate Limited,nse_eq,
+PRAJIND.NS,Praj Industries Limited,nse_eq,
+PRAKASH.NS,Prakash Industries Limited,nse_eq,
+PRAKASHSTL.NS,Prakash Steelage Limited,nse_eq,
+PRANAV.NS,Pranav Constructions Limited,nse_eq,
+PRASOLCHEM.NS,Prasol Chemicals Limited,nse_eq,
+PRAVEG.NS,Praveg Limited,nse_eq,
+PRAXIS.NS,Praxis Home Retail Limited,nse_eq,
+PRECAM.NS,Precision Camshafts Limited,nse_eq,
+PRECOT.NS,Precot Limited,nse_eq,
+PRECWIRE.NS,Precision Wires India Limited,nse_eq,
+PREMCO.NS,Premco Global Limited,nse_eq,
+PREMEXPLN.NS,Premier Explosives Limited,nse_eq,
+PREMIERPOL.NS,Premier Polyfilm Limited,nse_eq,
+PRICOLLTD.NS,Pricol Limited,nse_eq,
+PRIMESECU.NS,Prime Securities Limited,nse_eq,
+PRIMO.NS,Primo Chemicals Limited,nse_eq,
+PRINCEPIPE.NS,Prince Pipes And Fittings Limited,nse_eq,
+PRITI.NS,Priti International Limited,nse_eq,
+PRITIKAUTO.NS,Pritika Auto Industries Limited,nse_eq,
+PROSTARM.NS,Prostarm Info Systems Limited,nse_eq,
+PROTEAN.NS,Protean eGov Technologies Limited,nse_eq,
+PRSMJOHNSN.NS,Prism Johnson Limited,nse_eq,
+PRUDENT.NS,Prudent Corporate Advisory Services Limited,nse_eq,
+PRUDMOULI.NS,Prudential Sugar Corporation Limited,nse_eq,
+PSB.NS,Punjab & Sind Bank,nse_eq,
+PSPPROJECT.NS,PSP Projects Limited,nse_eq,
+PTC.NS,PTC India Limited,nse_eq,
+PTL.NS,PTL Enterprises Limited,nse_eq,
+PUNJABCHEM.NS,Punjab Chemicals & Crop Protection Limited,nse_eq,
+PURVA.NS,Puravankara Limited,nse_eq,
+PVP.NS,PVP Ventures Limited,nse_eq,
+PVSL.NS,Popular Vehicles and Services Limited,nse_eq,
+PYRAMID.NS,Pyramid Technoplast Limited,nse_eq,
+QPOWER.NS,Quality Power Electrical Equipments Limited,nse_eq,
+QUADFUTURE.NS,Quadrant Future Tek Limited,nse_eq,
+QUESS.NS,Quess Corp Limited,nse_eq,
+QUICKHEAL.NS,Quick Heal Technologies Limited,nse_eq,
+RACE.NS,Race Eco Chain Limited,nse_eq,
+RACLGEAR.NS,RACL Geartech Limited,nse_eq,
+RADAAN.NS,Radaan Mediaworks India Limited,nse_eq,
+RADIANTCMS.NS,Radiant Cash Management Services Limited,nse_eq,
+RADIOCITY.NS,Music Broadcast Limited,nse_eq,
+RAIN.NS,Rain Industries Limited,nse_eq,
+RAJMET.NS,Rajnandini Metal Limited,nse_eq,
+RAJOOENG.NS,Rajoo Engineers Limited,nse_eq,
+RAJPALAYAM.NS,Rajapalayam Mills Limited,nse_eq,
+RAJRATAN.NS,Rajratan Global Wire Limited,nse_eq,
+RAJSREESUG.NS,Rajshree Sugars & Chemicals Limited,nse_eq,
+RAJTV.NS,Raj Television Network Limited,nse_eq,
+RALLIS.NS,Rallis India Limited,nse_eq,
+RAMANEWS.NS,Shree Rama Newsprint Limited,nse_eq,
+RAMAPHO.NS,Rama Phosphates Limited,nse_eq,
+RAMASTEEL.NS,Rama Steel Tubes Limited,nse_eq,
+RAMCOIND.NS,Ramco Industries Limited,nse_eq,
+RAMCOSYS.NS,Ramco Systems Limited,nse_eq,
+RAMKY.NS,Ramky Infrastructure Limited,nse_eq,
+RAMRAT.NS,Ram Ratna Wires Limited,nse_eq,
+RANASUG.NS,Rana Sugars Limited,nse_eq,
+RANEHOLDIN.NS,Rane Holdings Limited,nse_eq,
+RATEGAIN.NS,Rategain Travel Technologies Limited,nse_eq,
+RATNAMANI.NS,Ratnamani Metals & Tubes Limited,nse_eq,
+RATNAVEER.NS,Ratnaveer Precision Engineering Limited,nse_eq,
+RAYMOND.NS,Raymond Limited,nse_eq,
+RAYMONDLSL.NS,Raymond Lifestyle Limited,nse_eq,
+RAYMONDREL.NS,Raymond Realty Limited,nse_eq,
+RBA.NS,Restaurant Brands Asia Limited,nse_eq,
+RCF.NS,Rashtriya Chemicals and Fertilizers Limited,nse_eq,
+REDTAPE.NS,Redtape Limited,nse_eq,
+REFEX.NS,Refex Industries Limited,nse_eq,
+REGAAL.NS,Regaal Resources Limited,nse_eq,
+REGENCERAM.NS,Regency Ceramics Limited,nse_eq,
+RELAXO.NS,Relaxo Footwears Limited,nse_eq,
+RELCHEMQ.NS,Reliance Chemotex Industries Limited,nse_eq,
+RELIABLE.NS,Reliable Data Services Limited,nse_eq,
+RELIGARE.NS,Religare Enterprises Limited,nse_eq,
+RELTD.NS,Ravindra Energy Limited,nse_eq,
+REMSONSIND.NS,Remsons Industries Limited,nse_eq,
+RENTOMOJO.NS,Rentomojo Limited,nse_eq,
+RENUKA.NS,Shree Renuka Sugars Limited,nse_eq,
+REPCOHOME.NS,Repco Home Finance Limited,nse_eq,
+REPRO.NS,Repro India Limited,nse_eq,
+RESPONIND.NS,Responsive Industries Limited,nse_eq,
+RGL.NS,Renaissance Global Limited,nse_eq,
+RHETAN.NS,Rhetan TMT Limited,nse_eq,
+RHL.NS,Robust Hotels Limited,nse_eq,
+RICOAUTO.NS,Rico Auto Industries Limited,nse_eq,
+RIIL.NS,Reliance Industrial Infrastructure Limited,nse_eq,
+RIR.NS,RIR Power Electronics Limited,nse_eq,
+RISHABH.NS,Rishabh Instruments Limited,nse_eq,
+RITCO.NS,Ritco Logistics Limited,nse_eq,
+RKDL.NS,Ravi Kumar Distilleries Limited,nse_eq,
+RKEC.NS,RKEC Projects Limited,nse_eq,
+RKSWAMY.NS,R K Swamy Limited,nse_eq,
+RMC.NS,RMC Switchgears Limited,nse_eq,
+RMDRIP.NS,R M Drip and Sprinklers Systems Limited,nse_eq,
+RML.NS,Rane (Madras) Limited,nse_eq,
+ROHLTD.NS,Royal Orchid Hotels Limited,nse_eq,
+ROLEXRINGS.NS,Rolex Rings Limited,nse_eq,
+ROML.NS,Raj Oil Mills Limited,nse_eq,
+ROSSARI.NS,Rossari Biotech Limited,nse_eq,
+ROSSELLIND.NS,Rossell India Limited,nse_eq,
+ROSSTECH.NS,Rossell Techsys Limited,nse_eq,
+ROTO.NS,Roto Pumps Limited,nse_eq,
+ROUTE.NS,ROUTE MOBILE LIMITED,nse_eq,
+RPEL.NS,Raghav Productivity Enhancers Limited,nse_eq,
+RPGLIFE.NS,RPG Life Sciences Limited,nse_eq,
+RPPINFRA.NS,R.P.P. Infra Projects Limited,nse_eq,
+RPPL.NS,Rajshree Polypack Limited,nse_eq,
+RPSGVENT.NS,RPSG VENTURES LIMITED,nse_eq,
+RPTECH.NS,Rashi Peripherals Limited,nse_eq,
+RRECL.NS,RDB Real Estate Constructions Limited,nse_eq,
+RRIL.NS,RRIL Limited,nse_eq,
+RSDFIN.NS,RSD Finance Limited,nse_eq,
+RSL.NS,Rajputana Stainless Limited,nse_eq,
+RSSOFTWARE.NS,R. S. Software (India) Limited,nse_eq,
+RSWM.NS,RSWM Limited,nse_eq,
+RSYSTEMS.NS,R Systems International Limited,nse_eq,
+RTNINDIA.NS,RattanIndia Enterprises Limited,nse_eq,
+RTNPOWER.NS,RattanIndia Power Limited,nse_eq,
+RUBFILA.NS,Rubfila International Limited,nse_eq,
+RUBYMILLS.NS,The Ruby Mills Limited,nse_eq,
+RUCHINFRA.NS,Ruchi Infrastructure Limited,nse_eq,
+RUCHIRA.NS,Ruchira Papers Limited,nse_eq,
+RUDRA.NS,Rudra Global Infra Products Limited,nse_eq,
+RUNWALENTR.NS,Runwal Enterprises Limited,nse_eq,
+RUPA.NS,Rupa & Company Limited,nse_eq,
+RUSTOMJEE.NS,Keystone Realtors Limited,nse_eq,
+RVHL.NS,Ravinder Heights Limited,nse_eq,
+RVTH.NS,Revathi Equipment India Limited,nse_eq,
+S&SPOWER.NS,S&S Power Switchgears Limited,nse_eq,
+SAATVIKGL.NS,Saatvik Green Energy Limited,nse_eq,
+SAB.NS,SAB Industries Limited,nse_eq,
+SADBHAV.NS,Sadbhav Engineering Limited,nse_eq,
+SADBHIN.NS,Sadbhav Infrastructure Project Limited,nse_eq,
+SADHNANIQ.NS,Sadhana Nitrochem Limited,nse_eq,
+SAFARI.NS,Safari Industries (India) Limited,nse_eq,
+SAGARDEEP.NS,Sagardeep Alloys Limited,nse_eq,
+SAGCEM.NS,Sagar Cements Limited,nse_eq,
+SAHLIBHFI.NS,Shalibhadra Finance Limited,nse_eq,
+SAHYADRI.NS,Sahyadri Industries Limited,nse_eq,
+SAICAPI.NS,Sai Capital Limited,nse_eq,
+SAIPARENT.NS,Sai Parenterals Limited,nse_eq,
+SAKAR.NS,Sakar Healthcare Limited,nse_eq,
+SAKHTISUG.NS,Sakthi Sugars Limited,nse_eq,
+SAKSOFT.NS,Saksoft Limited,nse_eq,
+SAKUMA.NS,Sakuma Exports Limited,nse_eq,
+SALASAR.NS,Salasar Techno Engineering Limited,nse_eq,
+SALONA.NS,Salona Cotspin Limited,nse_eq,
+SALSTEEL.NS,S.A.L. Steel Limited,nse_eq,
+SALZERELEC.NS,Salzer Electronics Limited,nse_eq,
+SAMBANDAM.NS,Sambandam Spinning Mills Limited,nse_eq,
+SAMBHAAV.NS,Sambhaav Media Limited,nse_eq,
+SAMBHV.NS,Sambhv Steel Tubes Limited,nse_eq,
+SAMHI.NS,Samhi Hotels Limited,nse_eq,
+SAMPANN.NS,Sampann Utpadan India Limited,nse_eq,
+SANATHAN.NS,Sanathan Textiles Limited,nse_eq,
+SANDESH.NS,The Sandesh Limited,nse_eq,
+SANDHAR.NS,Sandhar Technologies Limited,nse_eq,
+SANDUMA.NS,Sandur Manganese & Iron Ores Limited,nse_eq,
+SANGAMIND.NS,Sangam (India) Limited,nse_eq,
+SANGHVIMOV.NS,Sanghvi Movers Limited,nse_eq,
+SANOFI.NS,Sanofi India Limited,nse_eq,
+SANOFICONR.NS,Sanofi Consumer Healthcare India Limited,nse_eq,
+SANSTAR.NS,Sanstar Limited,nse_eq,
+SAPPHIRE.NS,Sapphire Foods India Limited,nse_eq,
+SAPPL.NS,Shree Ajit Pulp & Paper Limited,nse_eq,
+SAREGAMA.NS,Saregama India Limited,nse_eq,
+SARLAPOLY.NS,Sarla Performance Fibers Limited,nse_eq,
+SARVESHWAR.NS,Sarveshwar Foods Limited,nse_eq,
+SASKEN.NS,Sasken Technologies Limited,nse_eq,
+SATIA.NS,Satia Industries Limited,nse_eq,
+SATIN.NS,Satin Creditcare Network Limited,nse_eq,
+SAURASHCEM.NS,Saurashtra Cement Limited,nse_eq,
+SAYAJIHOTL.NS,Sayaji Hotels Limited,nse_eq,
+SAYAJIIND.NS,Sayaji Industries Limited,nse_eq,
+SBC.NS,SBC Exports Limited,nse_eq,
+SBCL.NS,Shivalik Bimetal Controls Limited,nse_eq,
+SBFC.NS,SBFC Finance Limited,nse_eq,
+SBGLP.NS,Suratwwala Business Group Limited,nse_eq,
+SBIFUNDS.NS,SBI Funds Management Limited,nse_eq,
+SCANSTL.NS,Scan Steels Limited,nse_eq,
+SCHAND.NS,S Chand And Company Limited,nse_eq,
+SCILAL.NS,Shipping Corporation of India Land and Assets Limited,nse_eq,
+SCODATUBES.NS,Scoda Tubes Limited,nse_eq,
+SCPL.NS,Sheetal Cool Products Limited,nse_eq,
+SDBL.NS,Som Distilleries & Breweries Limited,nse_eq,
+SEAMECLTD.NS,Seamec Limited,nse_eq,
+SECMARK.NS,SecMark Consultancy Limited,nse_eq,
+SECURKLOUD.NS,SECUREKLOUD TECHNOLOGIES LIMITED,nse_eq,
+SEDEMAC.NS,SEDEMAC Mechatronics Limited,nse_eq,
+SEIL.NS,Shanti Educational Initiatives Limited,nse_eq,
+SEJALLTD.NS,Sejal Glass Limited,nse_eq,
+SEKURITIND.NS,Saint Gobain Sekurit India Limited,nse_eq,
+SEMAC.NS,Semac Construction Limited,nse_eq,
+SENCO.NS,Senco Gold Limited,nse_eq,
+SENORES.NS,Senores Pharmaceuticals Limited,nse_eq,
+SEPC.NS,SEPC Limited,nse_eq,
+SERVOTECH.NS,Servotech Renewable Power System Limited,nse_eq,
+SESHAPAPER.NS,Seshasayee Paper and Boards Limited,nse_eq,
+SETCO.NS,Setco Automotive Limited,nse_eq,
+SETL.NS,Standard Engineering Technology Limited,nse_eq,
+SFCTECH.NS,SFC Environmental Technologies Limited,nse_eq,
+SFL.NS,Sheela Foam Limited,nse_eq,
+SGFIN.NS,SG Finserve Limited,nse_eq,
+SGIL.NS,Synergy Green Industries Limited,nse_eq,
+SGL.NS,STL Global Limited,nse_eq,
+SGLRES.NS,SGL Resources Limited,nse_eq,
+SGMART.NS,SG Mart Limited,nse_eq,
+SGRL.NS,Shree Ganesh Remedies Limited,nse_eq,
+SHADOWFAX.NS,Shadowfax Technologies Limited,nse_eq,
+SHAH.NS,Shah Metacorp Limited,nse_eq,
+SHAHINVEST.NS,Shah Investor's Home Limited,nse_eq,
+SHAILY.NS,Shaily Engineering Plastics Limited,nse_eq,
+SHAKTIPUMP.NS,Shakti Pumps (India) Limited,nse_eq,
+SHALBY.NS,Shalby Limited,nse_eq,
+SHALPAINTS.NS,Shalimar Paints Limited,nse_eq,
+SHANKARA.NS,Shankara Building Products Limited,nse_eq,
+SHANKESH.NS,Shankesh Jewellers Limited,nse_eq,
+SHANTI.NS,Shanti Overseas (India) Limited,nse_eq,
+SHANTIGEAR.NS,Shanthi Gears Limited,nse_eq,
+SHANTIGOLD.NS,Shanti Gold International Limited,nse_eq,
+SHARDACROP.NS,Sharda Cropchem Limited,nse_eq,
+SHARDAMOTR.NS,Sharda Motor Industries Limited,nse_eq,
+SHARDUL.NS,Shardul Securities Limited,nse_eq,
+SHAREINDIA.NS,Share India Securities Limited,nse_eq,
+SHBAJRG.NS,Shri Bajrang Alliance Limited,nse_eq,
+SHEMAROO.NS,Shemaroo Entertainment Limited,nse_eq,
+SHERVANI.NS,Shervani Industrial Syndicate Limited,nse_eq,
+SHILCTECH.NS,Shilchar Technologies Limited,nse_eq,
+SHILGRAVQ.NS,Shilp Gravures Limited,nse_eq,
+SHILPAMED.NS,Shilpa Medicare Limited,nse_eq,
+SHINDL.NS,Sharat Industries Limited,nse_eq,
+SHIPROCKET.NS,Shiprocket Limited,nse_eq,
+SHIVAAGRO.NS,Shiva Global Agro Industries Limited,nse_eq,
+SHIVACEM.NS,Shiva Cement Limited,nse_eq,
+SHIVALIK.NS,Shivalik Rasayan Limited,nse_eq,
+SHIVAMAUTO.NS,Shivam Autotech Limited,nse_eq,
+SHIVAMILLS.NS,Shiva Mills Limited,nse_eq,
+SHIVATEX.NS,Shiva Texyarn Limited,nse_eq,
+SHIVAUM.NS,Shiv Aum Steels Limited,nse_eq,
+SHK.NS,S H Kelkar and Company Limited,nse_eq,
+SHOPERSTOP.NS,Shoppers Stop Limited,nse_eq,
+SHRADDHA.NS,Shraddha Prime Projects Limited,nse_eq,
+SHRADHA.NS,Shradha Realty Limited,nse_eq,
+SHREDIGCEM.NS,Shree Digvijay Cement Co.Ltd,nse_eq,
+SHREEJISPG.NS,Shreeji Shipping Global Limited,nse_eq,
+SHREEPUSHK.NS,Shree Pushkar Chemicals & Fertilisers Limited,nse_eq,
+SHREYANIND.NS,Shreyans Industries Limited,nse_eq,
+SHRIKRISH.NS,Shri Krishna Devcon Limited,nse_eq,
+SHRINGARMS.NS,Shringar House of Mangalsutra Limited,nse_eq,
+SHRIRAMPPS.NS,Shriram Properties Limited,nse_eq,
+SHRJAGP.NS,Shri Jagdamba Polymers Limited,nse_eq,
+SHUKRAMED.NS,Shukra Medtech Limited,nse_eq,
+SHYAMCENT.NS,Shyam Century Ferrous Limited,nse_eq,
+SHYAMTEL.NS,Shyam Telecom Limited,nse_eq,
+SICAGEN.NS,Sicagen India Limited,nse_eq,
+SICALLOG.NS,Sical Logistics Limited,nse_eq,
+SIEL.NS,Superior Industrial Enterprises Limited,nse_eq,
+SIGACHI.NS,Sigachi Industries Limited,nse_eq,
+SIGIND.NS,Signet Industries Limited,nse_eq,
+SIGMA.NS,Sigma Solve Limited,nse_eq,
+SIGMAADV.NS,SIGMA ADVANCED SYSTEMS LIMITED,nse_eq,
+SIGNPOST.NS,Signpost India Limited,nse_eq,
+SIKA.NS,Sika Interplant Systems Limited,nse_eq,
+SIL.NS,Standard Industries Limited,nse_eq,
+SILGO.NS,Silgo Retail Limited,nse_eq,
+SILINV.NS,SIL Investments Limited,nse_eq,
+SILVERTUC.NS,Silver Touch Technologies Limited,nse_eq,
+SIMPLEXINF.NS,Simplex Infrastructures Limited,nse_eq,
+SIMPLXREA.NS,Simplex Realty Limited,nse_eq,
+SINCLAIR.NS,Sinclairs Hotels Limited,nse_eq,
+SINDHUTRAD.NS,Sindhu Trade Links Limited,nse_eq,
+SINGERIND.NS,Singer India Limited,nse_eq,
+SINTERCOM.NS,Sintercom India Limited,nse_eq,
+SIRCA.NS,Sirca Paints India Limited,nse_eq,
+SIS.NS,SIS LIMITED,nse_eq,
+SIYSIL.NS,Siyaram Silk Mills Limited,nse_eq,
+SJS.NS,S.J.S. Enterprises Limited,nse_eq,
+SKFINDIA.NS,SKF India Limited,nse_eq,
+SKFINDUS.NS,SKF India (Industrial) Limited,nse_eq,
+SKIPPER.NS,Skipper Limited,nse_eq,
+SKMEGGPROD.NS,SKM Egg Products Export (India) Limited,nse_eq,
+SKYGOLD.NS,SKY GOLD AND DIAMONDS LIMITED,nse_eq,
+SKYWAYS.NS,Skyways Air Services Limited,nse_eq,
+SMARTLINK.NS,Smartlink Holdings Limited,nse_eq,
+SMARTWORKS.NS,Smartworks Coworking Spaces Limited,nse_eq,
+SMCGLOBAL.NS,SMC Global Securities Limited,nse_eq,
+SMLMAH.NS,SML Mahindra Limited,nse_eq,
+SMSPHARMA.NS,SMS Pharmaceuticals Limited,nse_eq,
+SMT.NS,Sahajanand Medical Technologies Limited,nse_eq,
+SNOWMAN.NS,Snowman Logistics Limited,nse_eq,
+SOFTTECH.NS,Softtech Engineers Limited,nse_eq,
+SOLARA.NS,Solara Active Pharma Sciences Limited,nse_eq,
+SOLARWORLD.NS,Solarworld Energy Solutions Limited,nse_eq,
+SOLEX.NS,Solex Energy Limited,nse_eq,
+SOMANYCERA.NS,Somany Ceramics Limited,nse_eq,
+SOMATEX.NS,Soma Textiles & Industries Limited,nse_eq,
+SOMICONVEY.NS,Somi Conveyor Beltings Limited,nse_eq,
+SONA.NS,Sonaselection India Limited,nse_eq,
+SONAL.NS,Sonal Mercantile Limited,nse_eq,
+SONAMLTD.NS,SONAM LIMITED,nse_eq,
+SONATSOFTW.NS,Sonata Software Limited,nse_eq,
+SOTL.NS,Savita Oil Technologies Limited,nse_eq,
+SOUTHBANK.NS,The South Indian Bank Limited,nse_eq,
+SOUTHWEST.NS,South West Pinnacle Exploration Limited,nse_eq,
+SPAL.NS,S. P. Apparels Limited,nse_eq,
+SPANDANA.NS,Spandana Sphoorty Financial Limited,nse_eq,
+SPARC.NS,Sun Pharma Advanced Research Company Limited,nse_eq,
+SPCENET.NS,Spacenet Enterprises India Limited,nse_eq,
+SPECIALITY.NS,Speciality Restaurants Limited,nse_eq,
+SPECTRUM.NS,Spectrum Electrical Industries Limited,nse_eq,
+SPECTSTM.NS,Spectrum Talent Management Limited,nse_eq,
+SPELS.NS,SPEL Semiconductor Limited,nse_eq,
+SPENCERS.NS,Spencer's Retail Limited,nse_eq,
+SPIC.NS,Southern Petrochemicals Industries Corporation  Limited,nse_eq,
+SPLIL.NS,SPL Industries Limited,nse_eq,
+SPLPETRO.NS,Supreme Petrochem Limited,nse_eq,
+SPMLINFRA.NS,SPML Infra Limited,nse_eq,
+SPORTKING.NS,Sportking India Limited,nse_eq,
+SRD.NS,Shankar Lal Rampal Dye-Chem Limited,nse_eq,
+SRGHFL.NS,SRG Housing Finance Limited,nse_eq,
+SRHHYPOLTD.NS,Sree Rayalaseema Hi-Strength Hypo Limited,nse_eq,
+SRIT.NS,SRIT India Limited,nse_eq,
+SRM.NS,SRM Contractors Limited,nse_eq,
+SRTL.NS,Shree Ram Twistex Limited,nse_eq,
+SSDL.NS,Saraswati Saree Depot Limited,nse_eq,
+SSRETAIL.NS,SS Retail Limited,nse_eq,
+SSWL.NS,Steel Strips Wheels Limited,nse_eq,
+STALLION.NS,Stallion India Fluorochemicals Limited,nse_eq,
+STANLEY.NS,Stanley Lifestyles Limited,nse_eq,
+STAR.NS,Strides Pharma Science Limited,nse_eq,
+STARCEMENT.NS,Star Cement Limited,nse_eq,
+STARPAPER.NS,Star Paper Mills Limited,nse_eq,
+STARTECK.NS,Starteck Finance Limited,nse_eq,
+STCINDIA.NS,The State Trading Corporation of India Limited,nse_eq,
+STEAMHOUSE.NS,Steamhouse India Limited,nse_eq,
+STEELCAS.NS,Steelcast Limited,nse_eq,
+STEELCITY.NS,Steel City Securities Limited,nse_eq,
+STEELXIND.NS,STEEL EXCHANGE INDIA LIMITED,nse_eq,
+STEL.NS,Stel Holdings Limited,nse_eq,
+STERTOOLS.NS,Sterling Tools Limited,nse_eq,
+STLNETWORK.NS,STL Networks Limited,nse_eq,
+STOVEKRAFT.NS,Stove Kraft Limited,nse_eq,
+STUDDS.NS,Studds Accessories Limited,nse_eq,
+STYL.NS,Seshaasai Technologies Limited,nse_eq,
+STYLAMIND.NS,Stylam Industries Limited,nse_eq,
+STYLEBAAZA.NS,Baazar Style Retail Limited,nse_eq,
+STYRENIX.NS,Styrenix Performance Materials Limited,nse_eq,
+SUBEXLTD.NS,Subex Limited,nse_eq,
+SUBROS.NS,Subros Limited,nse_eq,
+SUDARCOLOR.NS,Sudarshan Colorants India Limited,nse_eq,
+SUDARSCHEM.NS,Sudarshan Chemical Industries Limited,nse_eq,
+SUDARSHAN.NS,Sudarshan Pharma Industries Limited,nse_eq,
+SUDEEPPHRM.NS,Sudeep Pharma Limited,nse_eq,
+SUKHJITS.NS,Sukhjit Starch & Chemicals Limited,nse_eq,
+SULA.NS,Sula Vineyards Limited,nse_eq,
+SUMEDHA.NS,Sumedha Fiscal Services Limited,nse_eq,
+SUMEETINDS.NS,Sumeet Industries Limited,nse_eq,
+SUMIT.NS,Sumit Woods Limited,nse_eq,
+SUMMITSEC.NS,Summit Securities Limited,nse_eq,
+SUNCLAY.NS,Sundaram Clayton Limited,nse_eq,
+SUNDARAM.NS,Sundaram Multi Pap Limited,nse_eq,
+SUNDRMBRAK.NS,Sundaram Brake Linings Limited,nse_eq,
+SUNDRMFAST.NS,Sundram Fasteners Limited,nse_eq,
+SUNDROP.NS,Sundrop Brands Limited,nse_eq,
+SUNFLAG.NS,Sunflag Iron And Steel Company Limited,nse_eq,
+SUNLOC.NS,Sunil Healthcare Limited,nse_eq,
+SUNRAKSHAK.NS,Sunrakshakk Industries India Limited,nse_eq,
+SUNSHIEL.NS,Sunshield Chemicals Limited,nse_eq,
+SUNSHINE.NS,Sunshine Pictures Limited,nse_eq,
+SUNTECK.NS,Sunteck Realty Limited,nse_eq,
+SUPERHOUSE.NS,Superhouse Limited,nse_eq,
+SUPERSPIN.NS,Super Spinning Mills Limited,nse_eq,
+SUPRAJIT.NS,Suprajit Engineering Limited,nse_eq,
+SUPREME.NS,Supreme Holdings & Hospitality (India) Limited,nse_eq,
+SUPREMEINF.NS,Supreme Infrastructure India Limited,nse_eq,
+SUPRIYA.NS,Supriya Lifescience Limited,nse_eq,
+SUPTANERY.NS,Super Tannery Limited,nse_eq,
+SURAJEST.NS,Suraj Estate Developers Limited,nse_eq,
+SURAJLTD.NS,Suraj Limited,nse_eq,
+SURAKSHA.NS,Suraksha Diagnostic Limited,nse_eq,
+SURANASOL.NS,Surana Solar Limited,nse_eq,
+SURANAT&P.NS,Surana Telecom and Power Limited,nse_eq,
+SURYALA.NS,Suryalata Spinning Mills Limited,nse_eq,
+SURYALAXMI.NS,Suryalakshmi Cotton Mills Limited,nse_eq,
+SURYAROSNI.NS,Surya Roshni Limited,nse_eq,
+SURYODAY.NS,Suryoday Small Finance Bank Limited,nse_eq,
+SUTLEJTEX.NS,Sutlej Textiles and Industries Limited,nse_eq,
+SUVEN.NS,Suven Life Sciences Limited,nse_eq,
+SUVIDHAA.NS,Suvidhaa Infoserve Limited,nse_eq,
+SUYOG.NS,Suyog Telematics Limited,nse_eq,
+SVGLOBAL.NS,S V Global Mill Limited,nse_eq,
+SVLL.NS,Shree Vasu Logistics Limited,nse_eq,
+SVPGLOB.NS,SVP GLOBAL TEXTILES LIMITED,nse_eq,
+SWARAJ.NS,Swaraj Suiting Limited,nse_eq,
+SWARAJENG.NS,Swaraj Engines Limited,nse_eq,
+SWASTIKAIN.NS,Swastika Infra Limited,nse_eq,
+SWELECTES.NS,Swelect Energy Systems Limited,nse_eq,
+SWISSMLTRY.NS,Swiss Military Consumer Goods Limited,nse_eq,
+SWSOLAR.NS,Sterling and Wilson Renewable Energy Limited,nse_eq,
+SYMBIOTEC.NS,Symbiotec Pharmalab Limited,nse_eq,
+SYMPHONY.NS,Symphony Limited,nse_eq,
+SYNCOMF.NS,Syncom Formulations (India) Limited,nse_eq,
+SYSTMTXC.NS,Systematix Corporate Services Limited,nse_eq,
+TAALTECH.NS,Taal Tech Limited,nse_eq,
+TAINWALCHM.NS,Tainwala Chemical and Plastic (I) Limited,nse_eq,
+TAJGVK.NS,Taj GVK Hotels & Resorts Limited,nse_eq,
+TAKE.NS,TAKE Limited,nse_eq,
+TALBROAUTO.NS,Talbros Automotive Components Limited,nse_eq,
+TAMBOLIIN.NS,Tamboli Industries Limited,nse_eq,
+TANAA.NS,Taneja Aerospace & Aviation Limited,nse_eq,
+TANLA.NS,Tanla Platforms Limited,nse_eq,
+TARACHAND.NS,Tara Chand InfraLogistic Solutions Limited,nse_eq,
+TARC.NS,TARC Limited,nse_eq,
+TARMAT.NS,Tarmat Limited,nse_eq,
+TARSONS.NS,Tarsons Products Limited,nse_eq,
+TASTYBITE.NS,Tasty Bite Eatables Limited,nse_eq,
+TATVA.NS,Tatva Chintan Pharma Chem Limited,nse_eq,
+TCC.NS,TCC Concept Limited,nse_eq,
+TCI.NS,Transport Corporation of India Limited,nse_eq,
+TCIEXP.NS,TCI Express Limited,nse_eq,
+TCIFINANCE.NS,TCI Finance Limited,nse_eq,
+TCPLPACK.NS,TCPL Packaging Limited,nse_eq,
+TEAMGTY.NS,Team India Guaranty Limited,nse_eq,
+TEAMLEASE.NS,Teamlease Services Limited,nse_eq,
+TECHNOCRAF.NS,Technocraft Ventures Limited,nse_eq,
+TECHNVISN.NS,TechNVision Ventures Limited,nse_eq,
+TECILCHEM.NS,TECIL Chemicals and Hydro Power Limited,nse_eq,
+TEMBO.NS,Tembo Global Industries Limited,nse_eq,
+TEMPSENS.NS,Tempsens Instruments (India) Limited,nse_eq,
+TEXINFRA.NS,Texmaco Infrastructure & Holdings Limited,nse_eq,
+TEXMOPIPES.NS,Texmo Pipes and Products Limited,nse_eq,
+TEXRAIL.NS,Texmaco Rail & Engineering Limited,nse_eq,
+TFCILTD.NS,Tourism Finance Corporation of India Limited,nse_eq,
+TFL.NS,Transwarranty Finance Limited,nse_eq,
+TGBHOTELS.NS,TGB Banquets And Hotels Limited,nse_eq,
+TGVSL.NS,TGV Sraac Limited,nse_eq,
+THACKER.NS,Thacker & Company Limited,nse_eq,
+THAKDEV.NS,Thakkers Developers Limited,nse_eq,
+THEINVEST.NS,The Investment Trust Of India Limited,nse_eq,
+THEJO.NS,Thejo Engineering Limited,nse_eq,
+THELEELA.NS,Leela Palaces Hotels & Resorts Limited,nse_eq,
+THEMISMED.NS,Themis Medicare Limited,nse_eq,
+THOMASCOOK.NS,Thomas Cook  (India)  Limited,nse_eq,
+THOMASCOTT.NS,Thomas Scott (India) Limited,nse_eq,
+THYROCARE.NS,Thyrocare Technologies Limited,nse_eq,
+TI.NS,Tilaknagar Industries Limited,nse_eq,
+TICL.NS,Twamev Construction and Infrastructure Limited,nse_eq,
+TIGERLOGS.NS,Tiger Logistics (India) Limited,nse_eq,
+TIIL.NS,Technocraft Industries (India) Limited,nse_eq,
+TIL.NS,TIL Limited,nse_eq,
+TIMETECHNO.NS,Time Technoplast Limited,nse_eq,
+TIMEX.NS,Timex Group India Limited,nse_eq,
+TINNARUBR.NS,Tinna Rubber and Infrastructure Limited,nse_eq,
+TIPSFILMS.NS,Tips Films Limited,nse_eq,
+TIPSMUSIC.NS,Tips Music Limited,nse_eq,
+TIRUMALCHM.NS,Thirumalai Chemicals Limited,nse_eq,
+TIRUPATIFL.NS,Tirupati Forge Limited,nse_eq,
+TMB.NS,Tamilnad Mercantile Bank Limited,nse_eq,
+TNPETRO.NS,Tamilnadu PetroProducts Limited,nse_eq,
+TNPL.NS,Tamil Nadu Newsprint & Papers Limited,nse_eq,
+TOKYOPLAST.NS,Tokyo Plast International Limited,nse_eq,
+TOLINS.NS,Tolins Tyres Limited,nse_eq,
+TONBO.NS,Tonbo Imaging India Limited,nse_eq,
+TOUCHWOOD.NS,Touchwood Entertainment Limited,nse_eq,
+TOYAMSL.NS,Toyam Sports Limited,nse_eq,
+TPHQ.NS,Teamo Productions HQ Limited,nse_eq,
+TPLPLASTEH.NS,TPL Plastech Limited,nse_eq,
+TRACXN.NS,Tracxn Technologies Limited,nse_eq,
+TRANSCOR.NS,Transcorp International Limited,nse_eq,
+TRANSPEK.NS,Transpek Industry Limited,nse_eq,
+TRANSRAILL.NS,Transrail Lighting Limited,nse_eq,
+TRAVELFOOD.NS,Travel Food Services Limited,nse_eq,
+TREEHOUSE.NS,Tree House Education & Accessories Limited,nse_eq,
+TREJHARA.NS,TREJHARA SOLUTIONS LIMITED,nse_eq,
+TREL.NS,Transindia Real Estate Limited,nse_eq,
+TRF.NS,TRF Limited,nse_eq,
+TRIGYN.NS,Trigyn Technologies Limited,nse_eq,
+TRITONV.NS,Triton Valves Limited,nse_eq,
+TRIVENI.NS,Triveni Engineering & Industries Limited,nse_eq,
+TRIVENIPT.NS,Triveni Power Transmission Limited,nse_eq,
+TRU.NS,TruCap Finance Limited,nse_eq,
+TRUALT.NS,TruAlt Bioenergy Limited,nse_eq,
+TSFINV.NS,TSF INVESTMENTS LIMITED,nse_eq,
+TTKHLTCARE.NS,TTK Healthcare Limited,nse_eq,
+TTKPRESTIG.NS,TTK Prestige Limited,nse_eq,
+TTL.NS,T T Limited,nse_eq,
+TURTLEMINT.NS,Turtlemint Fintech Solutions Limited,nse_eq,
+TUTIALKA.NS,Tuticorin Alkali Chemicals & Fertilizers Limited,nse_eq,
+TVSELECT.NS,TVS Electronics Limited,nse_eq,
+TVSHLTD.NS,TVS Holdings Limited,nse_eq,
+TVSSCS.NS,TVS Supply Chain Solutions Limited,nse_eq,
+TVSSRICHAK.NS,TVS Srichakra Limited,nse_eq,
+TVTODAY.NS,TV Today Network Limited,nse_eq,
+UDS.NS,Updater Services Limited,nse_eq,
+UEL.NS,Ujaas Energy Limited,nse_eq,
+UFLEX.NS,UFLEX Limited,nse_eq,
+UFO.NS,UFO Moviez India Limited,nse_eq,
+UGROCAP.NS,Ugro Capital Limited,nse_eq,
+UJJIVANSFB.NS,Ujjivan Small Finance Bank Limited,nse_eq,
+ULTRAMAR.NS,Ultramarine & Pigments Limited,nse_eq,
+UMAEXPORTS.NS,Uma Exports Limited,nse_eq,
+UMESLTD.NS,Usha Martin Education & Solutions Limited,nse_eq,
+UNICHEMLAB.NS,Unichem Laboratories Limited,nse_eq,
+UNIDT.NS,United Drilling Tools Limited,nse_eq,
+UNIECOM.NS,Unicommerce Esolutions Limited,nse_eq,
+UNIENTER.NS,Uniphos Enterprises Limited,nse_eq,
+UNIINFO.NS,Uniinfo Telecom Services Limited,nse_eq,
+UNIMECH.NS,Unimech Aerospace and Manufacturing Limited,nse_eq,
+UNIPARTS.NS,Uniparts India Limited,nse_eq,
+UNITECH.NS,Unitech Limited,nse_eq,
+UNITEDPOLY.NS,United Polyfab Gujarat Limited,nse_eq,
+UNITEDTEA.NS,The United Nilgiri Tea Estates Company Limited,nse_eq,
+UNIVCABLES.NS,Universal Cables Limited,nse_eq,
+UPHOT.NS,U P Hotels Limited,nse_eq,
+URAVIDEF.NS,Uravi Defence and Technology Limited,nse_eq,
+URJA.NS,Urja Global Limited,nse_eq,
+USK.NS,Udayshivakumar Infra Limited,nse_eq,
+UTKARSHBNK.NS,Utkarsh Small Finance Bank Limited,nse_eq,
+UTLSOLAR.NS,Fujiyama Power Systems Limited,nse_eq,
+UTTAMSUGAR.NS,Uttam Sugar Mills Limited,nse_eq,
+V2RETAIL.NS,V2 Retail Limited,nse_eq,
+VADILALIND.NS,Vadilal Industries Limited,nse_eq,
+VADILENT.NS,Vadilal Enterprises Limited,nse_eq,
+VAIBHAVGBL.NS,Vaibhav Global Limited,nse_eq,
+VAISHALI.NS,Vaishali Pharma Limited,nse_eq,
+VAKRANGEE.NS,Vakrangee Limited,nse_eq,
+VALIANTORG.NS,Valiant Organics Limited,nse_eq,
+VARDHACRLC.NS,Vardhman Acrylics Limited,nse_eq,
+VARDMNPOLY.NS,Vardhman Polytex Limited,nse_eq,
+VARMORA.NS,Varmora Granito Limited,nse_eq,
+VARROC.NS,Varroc Engineering Limited,nse_eq,
+VASCONEQ.NS,Vascon Engineers Limited,nse_eq,
+VASUPRADA.NS,Shri Vasuprada Plantations Limited,nse_eq,
+VASWANI.NS,Vaswani Industries Limited,nse_eq,
+VCL.NS,Vaxtex Cotfab Limited,nse_eq,
+VEDAVAAG.NS,VEDAVAAG Systems Limited,nse_eq,
+VEEDOL.NS,Veedol Corporation Limited,nse_eq,
+VEEFIN.NS,Veefin Solutions Limited,nse_eq,
+VEEGALAND.NS,Veegaland Developers Limited,nse_eq,
+VELJAN.NS,Veljan Denison Limited,nse_eq,
+VENKEYS.NS,Venky's (India) Limited,nse_eq,
+VENTIVE.NS,Ventive Hospitality Limited,nse_eq,
+VENUSPIPES.NS,Venus Pipes & Tubes Limited,nse_eq,
+VENUSREM.NS,Venus Remedies Limited,nse_eq,
+VERTOZ.NS,Vertoz Limited,nse_eq,
+VESUVIUS.NS,Vesuvius India Limited,nse_eq,
+VETO.NS,Veto Switchgears And Cables Limited,nse_eq,
+VGCL.NS,Vibrant Global Capital Limited,nse_eq,
+VGL.NS,VARVEE GLOBAL LIMITED,nse_eq,
+VGUARD.NS,V-Guard Industries Limited,nse_eq,
+VHL.NS,Vardhman Holdings Limited,nse_eq,
+VIDHIING.NS,Vidhi Specialty Food Ingredients Limited,nse_eq,
+VIDYAWIRES.NS,Vidya Wires Limited,nse_eq,
+VIJSOLX.NS,Vijay Solvex Limited,nse_eq,
+VIKASECO.NS,Vikas EcoTech Limited,nse_eq,
+VIKASLIFE.NS,Vikas Lifecare Limited,nse_eq,
+VIKRAMSOLR.NS,Vikram Solar Limited,nse_eq,
+VIKRAN.NS,Vikran Engineering Limited,nse_eq,
+VIMTALABS.NS,Vimta Labs Limited,nse_eq,
+VINATIORGA.NS,Vinati Organics Limited,nse_eq,
+VINCOFE.NS,Vintage Coffee And Beverages Limited,nse_eq,
+VINDHYATEL.NS,Vindhya Telelinks Limited,nse_eq,
+VINEETLAB.NS,Vineet Laboratories Limited,nse_eq,
+VINNY.NS,Vinny Overseas Limited,nse_eq,
+VINYLINDIA.NS,Vinyl Chemicals (India) Limited,nse_eq,
+VIPCLOTHNG.NS,VIP Clothing Limited,nse_eq,
+VIPIND.NS,VIP Industries Limited,nse_eq,
+VIPULLTD.NS,Vipul Limited,nse_eq,
+VIRINCHI.NS,Virinchi Limited,nse_eq,
+VIRTUALG.NS,Virtual Global Education Limited,nse_eq,
+VISACHROME.NS,VISA Chrome Limited,nse_eq,
+VISHAL.NS,Vishal Fabrics Limited,nse_eq,
+VISHNU.NS,Vishnu Chemicals Limited,nse_eq,
+VISHWARAJ.NS,Vishwaraj Sugar Industries Limited,nse_eq,
+VITAL.NS,Vital Chemtech Limited,nse_eq,
+VIVIANA.NS,Viviana Power Tech Limited,nse_eq,
+VIVIDHA.NS,Visagar Polytex Limited,nse_eq,
+VIVOBIOT.NS,Vivo Bio Tech Limited,nse_eq,
+VIYASH.NS,Viyash Scientific Limited,nse_eq,
+VLEGOV.NS,VL E-Governance & IT Solutions Limited,nse_eq,
+VLSFINANCE.NS,VLS Finance Limited,nse_eq,
+VMART.NS,V-Mart Retail Limited,nse_eq,
+VMSTMT.NS,VMS TMT Limited,nse_eq,
+VNL.NS,Vishal Nirmiti Limited,nse_eq,
+VOEPL.NS,Virtuoso Optoelectronics Limited,nse_eq,
+VOITHPAPR.NS,Voith Paper Fabrics India Limited,nse_eq,
+VOLTAMP.NS,Voltamp Transformers Limited,nse_eq,
+VPRPL.NS,Vishnu Prakash R Punglia Limited,nse_eq,
+VRAJ.NS,Vraj Iron and Steel Limited,nse_eq,
+VRLLOG.NS,VRL Logistics Limited,nse_eq,
+VSSL.NS,Vardhman Special Steels Limited,nse_eq,
+VSTIND.NS,VST Industries Limited,nse_eq,
+VSTL.NS,Vibhor Steel Tubes Limited,nse_eq,
+VSTTILLERS.NS,V.S.T Tillers Tractors Limited,nse_eq,
+WAAREEINDO.NS,Indosolar Limited,nse_eq,
+WAAREERTL.NS,Waaree Renewable Technologies Limited,nse_eq,
+WABAG.NS,VA Tech Wabag Limited,nse_eq,
+WAKEFIT.NS,Wakefit Innovations Limited,nse_eq,
+WALCHANNAG.NS,Walchandnagar Industries Limited,nse_eq,
+WANBURY.NS,Wanbury Limited,nse_eq,
+WATERBASE.NS,Waterbase Limited,nse_eq,
+WCIL.NS,Western Carriers (India) Limited,nse_eq,
+WEALTH.NS,Wealth First Portfolio Managers Limited,nse_eq,
+WEBELSOLAR.NS,Websol Energy System Limited,nse_eq,
+WEIZMANIND.NS,Weizmann Limited,nse_eq,
+WEL.NS,Wonder Electricals Limited,nse_eq,
+WELENT.NS,Welspun Enterprises Limited,nse_eq,
+WELINV.NS,Welspun Investments and Commercials Limited,nse_eq,
+WELSPLSOL.NS,Welspun Specialty Solutions Limited,nse_eq,
+WENDT.NS,Wendt (India) Limited,nse_eq,
+WESTLIFE.NS,WESTLIFE FOODWORLD LIMITED,nse_eq,
+WEWIN.NS,WE WIN LIMITED,nse_eq,
+WEWORK.NS,WeWork India Management Limited,nse_eq,
+WHBRADY.NS,WH Brady & Company Limited,nse_eq,
+WHEELS.NS,Wheels India Limited,nse_eq,
+WINDLAS.NS,Windlas Biotech Limited,nse_eq,
+WINDMACHIN.NS,Windsor Machines Limited,nse_eq,
+WIPL.NS,The Western India Plywoods Limited,nse_eq,
+WONDERLA.NS,Wonderla Holidays Limited,nse_eq,
+WORTHPERI.NS,Worth Peripherals Limited,nse_eq,
+WPIL.NS,WPIL Limited,nse_eq,
+WSI.NS,W S Industries (I) Limited,nse_eq,
+WSTCSTPAPR.NS,West Coast Paper Mills Limited,nse_eq,
+XCHANGING.NS,Xchanging Solutions Limited,nse_eq,
+XELPMOC.NS,Xelpmoc Design And Tech Limited,nse_eq,
+XPROINDIA.NS,Xpro India Limited,nse_eq,
+XTGLOBAL.NS,Xtglobal Infotech Limited,nse_eq,
+XTRANET.NS,Xtranet Technologies Limited,nse_eq,
+YASHO.NS,Yasho Industries Limited,nse_eq,
+YATHARTH.NS,Yatharth Hospital & Trauma Care Services Limited,nse_eq,
+YATRA.NS,Yatra Online Limited,nse_eq,
+YOGI.NS,Yogi Limited,nse_eq,
+YUKEN.NS,Yuken India Limited,nse_eq,
+ZAGGLE.NS,Zaggle Prepaid Ocean Services Limited,nse_eq,
+ZEELEARN.NS,Zee Learn Limited,nse_eq,
+ZENITHEXPO.NS,Zenith Exports Limited,nse_eq,
+ZENITHSTL.NS,Zenith Steel Pipes & Industries Limited,nse_eq,
+ZETWERK.NS,Zetwerk Manufacturing Businesses Limited,nse_eq,
+ZFSTEERING.NS,ZF Steering Gear (India) Limited,nse_eq,
+ZIMLAB.NS,Zim Laboratories Limited,nse_eq,
+ZODIAC.NS,Zodiac Energy Limited,nse_eq,
+ZODIACLOTH.NS,Zodiac Clothing Company Limited,nse_eq,
+ZOTA.NS,Zota Health Care LImited,nse_eq,
+ZSARACOM.NS,Saraswati Commercial India Limited,nse_eq,
+ZUARI.NS,Zuari Agro Chemicals Limited,nse_eq,
+ZUARIIND.NS,ZUARI INDUSTRIES LIMITED,nse_eq,

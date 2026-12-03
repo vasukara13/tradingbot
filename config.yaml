@@ -1,0 +1,33 @@
+capital: 10000.0
+currency: INR
+data:
+  provider: yfinance
+  interval: 15m
+  lookback_days: 15
+  cache_ttl_minutes: 15
+universe:
+  segments:
+  - nifty500
+  - midcap
+  - largecap
+  - all_nse
+  - nifty50
+  custom: []
+  max_symbols: 0
+strategy:
+  name: intraday
+  params: {}
+risk:
+  risk_per_trade_pct: 1.5
+  stop_loss_pct: 1.0
+  target_pct: 2.4
+  trailing_stop_pct: 1.2
+  max_positions: 8
+  max_alloc_pct: 20.0
+  daily_loss_limit_pct: 4.0
+costs:
+  segment: intraday
+  slippage_bps: 5
+  brokerage_per_order: 20
+trading:
+  style: intraday
