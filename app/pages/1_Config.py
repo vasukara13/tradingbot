@@ -7,16 +7,21 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 import streamlit as st  # noqa: E402
 
-from app.common import current_symbols, get_config, set_config  # noqa: E402
+from app.common import (apply_theme, current_symbols, get_config,  # noqa: E402
+                        render_nav, render_page_header, set_config)
 from src.config import apply_style_defaults, save_config  # noqa: E402
 from src.data.universe import (catalog_counts, normalize_symbol,  # noqa: E402
                                refresh_nse_universe)
 from src.strategies.registry import available_strategies  # noqa: E402
 
-st.set_page_config(page_title="Config", page_icon="⚙️", layout="wide")
-st.title("⚙️ Advanced Settings")
-st.caption("Most users can just use the home **NSE Stock Finder**. Use this page "
-           "to fine-tune risk rules, costs, or save defaults to `config.yaml`.")
+st.set_page_config(page_title="NSE Pulse · Settings", page_icon="▲",
+                   layout="wide", initial_sidebar_state="collapsed")
+apply_theme()
+render_nav()
+render_page_header(
+    "Settings",
+    "Configure universe, risk rules, costs, or save defaults to config.yaml.",
+)
 
 cfg = copy.deepcopy(get_config())
 counts = catalog_counts()

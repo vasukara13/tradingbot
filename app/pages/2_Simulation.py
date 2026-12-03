@@ -8,17 +8,21 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 import pandas as pd  # noqa: E402
 import streamlit as st  # noqa: E402
 
-from app.common import (DISCLAIMER, current_symbols, equity_chart,  # noqa: E402
-                        get_config)
+from app.common import (DISCLAIMER, apply_theme, current_symbols,  # noqa: E402
+                        equity_chart, get_config, render_nav, render_page_header)
 from src.config import apply_style_defaults  # noqa: E402
 from src.data.provider import get_provider  # noqa: E402
 from src.simulation.paper_engine import SimulationEngine  # noqa: E402
 from src.strategies.registry import available_strategies, get_strategy  # noqa: E402
 
-st.set_page_config(page_title="Simulation", page_icon="📈", layout="wide")
-st.title("📈 Paper Trading Simulation")
-st.caption("Trades Swing or Intraday bar-by-bar with virtual INR, realistic Indian "
-           "brokerage/STT/GST, trailing stops, daily loss limits, and 15:15 IST intraday square-off.")
+st.set_page_config(page_title="NSE Pulse · Simulation", page_icon="▲",
+                   layout="wide", initial_sidebar_state="collapsed")
+apply_theme()
+render_nav()
+render_page_header(
+    "Paper Simulation",
+    "Bar-by-bar replay with realistic Indian charges, trailing stops, daily loss limits, and 15:15 IST intraday square-off.",
+)
 
 cfg = get_config()
 symbols = current_symbols(cfg)

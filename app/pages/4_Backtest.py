@@ -7,17 +7,22 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 import pandas as pd  # noqa: E402
 import streamlit as st  # noqa: E402
 
-from app.common import (DISCLAIMER, current_symbols,  # noqa: E402
-                        get_config, multi_equity_chart)
+from app.common import (DISCLAIMER, apply_theme, current_symbols,  # noqa: E402
+                        get_config, multi_equity_chart, render_nav,
+                        render_page_header)
 from src.backtest.engine import run_backtest, run_backtest_universe  # noqa: E402
 from src.config import STYLE_DEFAULTS  # noqa: E402
 from src.data.provider import get_provider  # noqa: E402
 from src.strategies.registry import available_strategies, get_strategy  # noqa: E402
 
-st.set_page_config(page_title="Backtest", page_icon="🧪", layout="wide")
-st.title("🧪 Backtest & compare strategies")
-st.caption("Validate Swing or Intraday strategies on real history before trusting one. "
-           "Includes realistic Indian transaction costs and a Buy & Hold benchmark.")
+st.set_page_config(page_title="NSE Pulse · Backtest", page_icon="▲",
+                   layout="wide", initial_sidebar_state="collapsed")
+apply_theme()
+render_nav()
+render_page_header(
+    "Backtest",
+    "Compare Swing & Intraday strategies against Buy & Hold with realistic Indian transaction costs.",
+)
 
 cfg = get_config()
 symbols = current_symbols(cfg)
