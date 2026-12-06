@@ -2,5 +2,7 @@ unique_ids:
   assets: {}
   forms: {}
   modules: {}
-  scripts: {}
-  server_modules: {}
+  scripts:
+    Script: '1796584617367725772340607.0168'
+  server_modules:
+    ServerModule1: '1796584611251214487737310.24863'
